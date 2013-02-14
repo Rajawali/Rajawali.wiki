@@ -55,6 +55,7 @@ In most cases this will resolve all current build problems. If some remain there
 1. Repeat for each project
 
 **Restart Eclipse**
+
 Simply shutting down the program and reopening your workspace will clear the errors. This is what I have to do almost every time.
 
 
