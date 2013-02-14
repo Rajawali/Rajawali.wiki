@@ -47,6 +47,7 @@ Upon initial import of `RajawaliExamples` you may find that Eclipse produces a f
 In most cases this will resolve all current build problems. If some remain there are a couple steps to try before throwing in the towel and asking for support.
 
 **Clean the projects individually** Sometimes cleaning "all" won't do the trick.
+
 1. Click `Project` menu, select `Clean...`
 1. Choose `Clean projects selected below`
 1. Select your project
