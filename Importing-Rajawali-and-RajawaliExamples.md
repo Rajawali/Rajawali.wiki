@@ -1,6 +1,6 @@
 This is a quick guide on how to import `Rajawali` and `RajawaliExamples` for the first time.
 
-For this process I am assuming that you have already taken the necessary first steps of getting Eclipse for Android up and running. If you have not done that yet head over to our friends [Google](http://developer.android.com/sdk/index.html)and pick up the bundle.
+For this process I am assuming that you have already taken the necessary first steps of getting Eclipse for Android up and running. If you have not done that yet head over to our friends [Google](http://developer.android.com/sdk/index.html) and pick up the bundle.
 
 You should also set up a GitHub account, and I highly recommend using the GitHub application (links in the footer of this page) for managing your repositories. Once you have gotten this far you are ready to start working with Rajawali.
 
