@@ -13,6 +13,7 @@ I like cloning because it uses the GitHub application, and has an option for ins
 You can download or clone the projects from their main repository pages:
 
 [Rajawali](https://github.com/MasDennis/Rajawali)
+
 [RajawaliExamples](https://github.com/MasDennis/RajawaliExamples)
 
 
