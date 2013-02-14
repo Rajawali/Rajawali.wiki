@@ -31,7 +31,7 @@ Launch Eclipse and create a workspace if you don't already have one. I won't go 
 After a short time the project will be copied and imported. Repeat the above steps for `RajawaliExamples`
 
 ### OMG Eclipse Errors!!!1!
-Upon initial import of `RajawaliExamples` you may find that Eclipse produces a few errors. This is cause by the linkage between the `Rajawali` library and the examples project being severed. You have to re-establish this connection before `RajawaliExamples` will compile.
+Upon initial import of `RajawaliExamples` you may find that Eclipse produces a few errors. This is caused by the linkage between the `Rajawali` library and the examples project being severed. You have to re-establish this connection before `RajawaliExamples` will compile.
 
 1. Select `RajawaliExamples` in the Package Explorer view
 1. Click the `Project` menu, and select `Properties`
