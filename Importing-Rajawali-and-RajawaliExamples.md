@@ -1,4 +1,4 @@
-This is a quick guide on how to import Rajawali and RajawaliExamples for the first time.
+This is a quick guide on how to import `Rajawali` and `RajawaliExamples` for the first time.
 
 For this process I am assuming that you have already taken the necessary first steps of getting Eclipse for Android up and running. If you have not done that yet head over to our friends [Google](http://developer.android.com/sdk/index.html)and pick up the bundle.
 
@@ -6,7 +6,7 @@ You should also set up a GitHub account, and I highly recommend using the GitHub
 
 ### Cloning vs. Downloading
 
-The first step is to make a local copy of the Rajawali and RajawaliExamples projects. There are two easy ways in GitHub to do this. You can either download a ****ZIP archive of the project, or you can ****clone the project.
+The first step is to make a local copy of the `Rajawali` and `RajawaliExamples` projects. There are two easy ways in GitHub to do this. You can either download a **ZIP** archive of the project, or you can **clone** the project.
 
 I like cloning because it uses the GitHub application, and has an option for instantly synchronizing your local copy with the remote repo.  This is a fast and easy way to get the latest updates that are pushed.
 
