@@ -1,4 +1,4 @@
-Sample implementation of lens flares by Andrew J. For more details view the original blog post:
+Rajawali now supports plugins allowing for complex effects to be rendered surpassing the limiting Post Processing implementation. For more details you can visit Andrews blog and use the below below example as reference.
 
 [Introducing Plugin Architecture For Rajawali](http://www.andrewjo.com/blog/mobile-development/introducing-plugin-architecture-for-rajawali)
 
