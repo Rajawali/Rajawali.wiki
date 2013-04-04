@@ -1,5 +1,5 @@
 This is not really a tutorial but I have taken the time to implement a SharedPreferences implementation in my Rajawali test project. If you use this approach, settings 'should' work across activities/wallpapers/previews seamlessly and without a lot of effort and duplicated code. This is the approach I have been using my last few applications and wallpapers and I have not run into problems yet. This does not mean the approach is full proof but it does mean it works better than listeners which have constant problems of not behaving as expected.
 
-https://github.com/MasDennis/Rajawali/issues/518#issuecomment-15896438
+https://github.com/ToxicBakery/Rajawali-Wallpaper-And-Activity-Example
 
 To reiterate what I have said in previous issues. SharedPreference listeners should really only ever be used in your Preference Activities and you should probably make those activities single instance depending on what your listeners are doing. I believe the general notion that activities should implement OnSharedPreferencesChanged is wrong. I do not believe SharedPreferences listeners where ever intended to be used from multiple activities and instead are only provided so that custom behaviors can be implemented in the PreferenceActivity implementation.
