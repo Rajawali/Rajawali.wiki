@@ -17,3 +17,26 @@ lightAnim.setTransformable3D(mLight);
 lightAnim.start();
 ```
 That’s all there is to it. For a full example check out the [RajawaliExamples](https://github.com/MasDennis/RajawaliExamples/tree/master/src/com/monyetmabuk/rajawali/tutorials) project on Github.
+
+
+# SIMPLIFIED IMAGE MAPPING
+As of pull request [#438](https://github.com/MasDennis/Rajawali/pull/438) you can apply image maps directly to the stock materials to simplify alpha, specular, and normal mapping.
+
+Map support by material:<br/>
+`PhongMaterial` - Bump/Norm, Spec, Alpha<br/>
+`GouraudMaterial` - Spec, Alpha<br/>
+`SimpleMaterial` - Alpha<br/>
+
+Here is an example of how mapping is utilized:
+```
+PhongMaterial myMappedMaterial = new PhongMaterial();
+myMappedMaterial.addTexture(mTextureManager.addTexture(BitmapFactory.decodeResource(mContext.getResources(), R.drawable.diffuseTexture), TextureType.DIFFUSE));
+myMappedMaterial.addTexture(mTextureManager.addTexture(BitmapFactory.decodeResource(mContext.getResources(), R.drawable.alphaTexture), TextureType.ALPHA)); //Black and white alpha map where white is opaque
+myMappedMaterial.addTexture(mTextureManager.addTexture(BitmapFactory.decodeResource(mContext.getResources(), R.drawable.normalTexture), TextureType.BUMP)); //RGB normal map
+
+BaseObject3D mObject = newBaseObject3D();
+mObject.setMaterial(myMappedMaterial);
+mObject.addLight(new PointLight());
+
+addChild(mObject);
+```
