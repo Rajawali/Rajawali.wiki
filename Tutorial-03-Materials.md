@@ -117,13 +117,13 @@ myObject.addTexture(mTextureManager.addTexture(sphereMap, TextureType.SPHERE_MAP
 myObject.addTexture(mTextureManager.addTexture(texture, TextureType.DIFFUSE));
 ```
 # BUMP MAP/NORMAL MAP MATERIAL
-See http://www.rozengain.com/blog/2012/03/26/rajawali-tutorial-13-bumpnormal-mapping/
+See https://github.com/MasDennis/Rajawali/wiki/Tutorial-14-Bump-Normal-Mapping
 
 # PARTICLE MATERIAL
-See http://www.rozengain.com/blog/2012/02/27/rajawali-tutorial-11-a-better-faster-particle-system/
+See https://github.com/MasDennis/Rajawali/wiki/Tutorial-11-Particles
 
 # CUSTOM MATERIAL/GLSL SHADER
-See http://www.rozengain.com/blog/2012/02/22/rajawali-tutorial-7-creating-a-custom-material-glsl-shader/
+See https://github.com/MasDennis/Rajawali/wiki/Tutorial-09-Creating-a-Custom-Material---GLSL-Shader
 
 # TOON/CEL MATERIAL
 For a nice cartoon-style effect. Read more about this in [this Wikipedia article](http://en.wikipedia.org/wiki/Cel-shaded_animation).
