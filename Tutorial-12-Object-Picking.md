@@ -47,5 +47,4 @@ public void getObjectAt(float x, float y) {
 	mPicker.getObjectAt(x, y);
 }
 ```
-Here’s the activity source code: [RajawaliObjectPickingActivity.java](https://github.com/MasDennis/RajawaliExamples/blob/master/src/com/monyetmabuk/rajawali/tutorials/RajawaliObjectPickingActivity.java)
-Here’s the renderer source code: [RajawaliObjectPickingRenderer.java](https://github.com/MasDennis/RajawaliExamples/blob/master/src/com/monyetmabuk/rajawali/tutorials/RajawaliObjectPickingRenderer.java)
+Here’s the activity source code: [RajawaliObjectPickingActivity.java](https://github.com/MasDennis/RajawaliExamples/blob/master/src/com/monyetmabuk/rajawali/tutorials/RajawaliObjectPickingActivity.java) and the renderer source code: [RajawaliObjectPickingRenderer.java](https://github.com/MasDennis/RajawaliExamples/blob/master/src/com/monyetmabuk/rajawali/tutorials/RajawaliObjectPickingRenderer.java)
