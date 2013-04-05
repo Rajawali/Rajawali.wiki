@@ -7,7 +7,7 @@ For samples of how to implement features of Rajawalie, please see the [Examples]
 Or check out many of the [apps created using Rajawali](https://github.com/MasDennis/Rajawali/wiki/Made-With-Rajawali) so far
 
 **Tutorials**
-1. [Basic Setup & a Sphere](https://github.com/MasDennis/Rajawali/wiki/Tutorial-01----Basic-Setup-&-a-Sphere)
-2. [Creating a Live Wallpaper and Importing a Model](https://github.com/MasDennis/Rajawali/wiki/Tutorial-02-Creating-a-Live-Wallpaper-and-Importing-a-Model)
-3. [Materials](https://github.com/MasDennis/Rajawali/wiki/Tutorial-03-Materials)
-4. [Optimization](https://github.com/MasDennis/Rajawali/wiki/Tutorial-04-Optimization)
+1. [Basic Setup & a Sphere](https://github.com/MasDennis/Rajawali/wiki/Tutorial-01----Basic-Setup-&-a-Sphere)  
+2. [Creating a Live Wallpaper and Importing a Model](https://github.com/MasDennis/Rajawali/wiki/Tutorial-02-Creating-a-Live-Wallpaper-and-Importing-a-Model)  
+3. [Materials](https://github.com/MasDennis/Rajawali/wiki/Tutorial-03-Materials)  
+4. [Optimization](https://github.com/MasDennis/Rajawali/wiki/Tutorial-04-Optimization)  
