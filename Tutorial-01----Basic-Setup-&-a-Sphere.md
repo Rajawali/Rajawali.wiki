@@ -10,7 +10,7 @@ Create a new project in Eclipse (Right-click in Package Explorer and choose New 
 * Import the Rajawali project into Eclipse
 * In your project's settings, [add a library reference](https://developer.android.com/tools/projects/projects-eclipse.html#ReferencingLibraryProject) to Rajawali
 
-See [this page](https://github.com/MasDennis/Rajawali/wiki/Importing-Rajawali-and-RajawaliExamples) for comprehensive guide about how to set up Rajawali.
+See [this page](https://github.com/MasDennis/Rajawali/wiki/Importing-Rajawali-and-RajawaliExamples) for a comprehensive guide about how to set up Rajawali.
 
 Open the RajawaliTutorial1Activity class and change this line:
 ```
