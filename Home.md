@@ -2,11 +2,14 @@ Welcome to the Rajawali wiki!!
 
 For first time users please see the [installation guide](https://github.com/MasDennis/Rajawali/wiki/Importing-Rajawali-and-RajawaliExamples)
 
-For samples of how to implement features of Rajawali, please see the [Examples](https://github.com/MasDennis/RajawaliExamples).
+## Examples
+1. [Official Rajawali Examples] (https://github.com/MasDennis/Rajawali/wiki/Made-With-Rajawali)
+2. [Test Activity and Wallpaper] (https://github.com/ToxicBakery/Rajawali-Wallpaper-And-Activity-Example)
 
-Or check out many of the [apps created using Rajawali](https://github.com/MasDennis/Rajawali/wiki/Made-With-Rajawali) so far
+## In The Wild
+Many great applications and wallpapers have been created using Rajawali. To view some of these or to add your own creation, check out [Made With Rajawali] (https://github.com/MasDennis/Rajawali/wiki/Made-With-Rajawali)
 
-**Tutorials**  
+## Tutorials  
 1. [Basic Setup & a Sphere](https://github.com/MasDennis/Rajawali/wiki/Tutorial-01----Basic-Setup-&-a-Sphere)  
 2. [Creating a Live Wallpaper and Importing a Model](https://github.com/MasDennis/Rajawali/wiki/Tutorial-02-Creating-a-Live-Wallpaper-and-Importing-a-Model)  
 3. [Materials](https://github.com/MasDennis/Rajawali/wiki/Tutorial-03-Materials)  
