@@ -15,7 +15,7 @@ mCube.addTexture(mTextureManager.addTexture(texture));
 ```
 
 # GOURAUD MATERIAL
-This material can be used in combination with a light. For more info check out [this Wikipedia article](http://en.wikipedia.org/wiki/Phong_shading).
+This material can be used in combination with a light. For more info check out [this Wikipedia article](http://en.wikipedia.org/wiki/Gouraud_shading).
 ```
 mLight = new DirectionalLight();
 mLight.setPosition(0, 5, -3);
@@ -28,7 +28,7 @@ mCube.addLight(mLight);
 ```
 
 # PHONG MATERIAL
-Use this material to get nice specular highlights. See [this article](http://en.wikipedia.org/wiki/Reflection_mapping) on Wikipedia.
+Use this material to get nice specular highlights. See [this article](http://en.wikipedia.org/wiki/Phong_shading) on Wikipedia.
 ```
 PhongMaterial phong = new PhongMaterial();
 phong.setSpecularColor(0xffffffff); // white
@@ -38,6 +38,29 @@ phong.setUseColor(true);
 mCube.setMaterial(phong);
 mCube.addLight(mLight);
 ```
+
+# IMAGE MAPPING
+As of pull request [#438](https://github.com/MasDennis/Rajawali/pull/438) you can apply image maps directly to the stock materials to simplify alpha, specular, and normal mapping.
+
+Map support by material:<br/>
+`PhongMaterial` - Bump/Norm, Spec, Alpha<br/>
+`GouraudMaterial` - Spec, Alpha<br/>
+`SimpleMaterial` - Alpha<br/>
+
+Here is an example of how mapping is utilized:
+```
+PhongMaterial myMappedMaterial = new PhongMaterial();
+myMappedMaterial.addTexture(mTextureManager.addTexture(BitmapFactory.decodeResource(mContext.getResources(), R.drawable.diffuseTexture), TextureType.DIFFUSE));
+myMappedMaterial.addTexture(mTextureManager.addTexture(BitmapFactory.decodeResource(mContext.getResources(), R.drawable.alphaTexture), TextureType.ALPHA)); //Black and white alpha map where white is opaque
+myMappedMaterial.addTexture(mTextureManager.addTexture(BitmapFactory.decodeResource(mContext.getResources(), R.drawable.normalTexture), TextureType.BUMP)); //RGB normal map
+
+BaseObject3D mObject = newBaseObject3D();
+mObject.setMaterial(myMappedMaterial);
+mObject.addLight(new PointLight());
+
+addChild(mObject);
+```
+
 # ENVIRONMENT CUBE MAP MATERIAL
 This is a reflective material. It requires 6 textures. Check [this Wikipedia article](http://en.wikipedia.org/wiki/Reflection_mapping) for more information.
 ```
