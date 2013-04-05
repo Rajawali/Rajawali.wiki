@@ -11,6 +11,6 @@ Or check out many of the [apps created using Rajawali](https://github.com/MasDen
 2. [Creating a Live Wallpaper and Importing a Model](https://github.com/MasDennis/Rajawali/wiki/Tutorial-02-Creating-a-Live-Wallpaper-and-Importing-a-Model)  
 3. [Materials](https://github.com/MasDennis/Rajawali/wiki/Tutorial-03-Materials)  
 4. [Optimization](https://github.com/MasDennis/Rajawali/wiki/Tutorial-04-Optimization)  
-5. [Skybox] (https://github.com/MasDennis/Rajawali/wiki/Tutorial-5-Skybox)  
+5. [Skybox] (https://github.com/MasDennis/Rajawali/wiki/Tutorial-05-Skybox)  
 6. [Screenshots] (https://github.com/MasDennis/Rajawali/wiki/Tutorial-06-Screenshots)  
 7. [Plugins] (https://github.com/MasDennis/Rajawali/wiki/Tutorial-05-Plugins)  
