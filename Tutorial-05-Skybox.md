@@ -14,3 +14,14 @@ Your skybox texture needs to look like this (resize the height so that it is a s
 ![Skybox using a single image](http://www.rozengain.com/files/skybox.jpg)
 
 You can view the source files for the Activity [here](https://github.com/MasDennis/RajawaliExamples/blob/master/src/com/monyetmabuk/rajawali/tutorials/RajawaliSkyboxActivity.java) and the Renderer [here](https://github.com/MasDennis/RajawaliExamples/blob/master/src/com/monyetmabuk/rajawali/tutorials/RajawaliSkyboxRenderer.java).
+
+# UPDATING A SKYBOX TEXTURE
+
+Skybox textures can be update by calling the `Renderer`'s `updateSkybox()` method. There are two `updateSkybox()` methods. One is for a single texture skybox and the other is for a 6 texture skybox:
+```
+updateSkybox(R.drawable.single_texture);
+```
+or
+```
+updateSkybox(R.drawable.posz, R.drawable.posx, R.drawable.negz, R.drawable.negx, R.drawable.posy, R.drawable.negy);
+```
