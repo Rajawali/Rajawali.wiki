@@ -8,6 +8,10 @@ Real applications made with Rajawali.
 ### Beach in Bali
 [![Beach In Bali 3D](http://www.rozengain.com/files/rajawali/beach_in_bali.png)](https://play.google.com/store/apps/details?id=looksapp.classes)
 
+### Blue Marble HD
+[![Blue Marble HD Wallpaper](https://lh3.ggpht.com/il9oofGM5rzjqgOlIXuSo7Hssppe3zD9dl1SYQHvUatGyu7fAtRwpMbINHpET5aWHHUC=w705)]
+(https://play.google.com/store/apps/details?id=com.acxentra.wallpaper.bluemarblehd)
+
 ### Blinds Live Wallpaper
 [![Blinds Live Wallpaper] (https://lh5.ggpht.com/7qd4bD-K3yOxwmIS65EJPC0NinGL1LQAAKkfW5NLwt85Td6V6tmZvmObRPdw5256yd4=w705)]
 (https://play.google.com/store/apps/details?id=com.ToxicBakery.lwp.blinds)
