@@ -2,3 +2,22 @@ Rajawali includes support for various methods of texture compression. The most c
 
 Texture compression is the easiest way to achieve performance gains and save memory space at the same time because the size of the texture in the case of ETC1 compression is about 6:1 ratio. The performance is gained even further by enabling mipmapping at the cost of extra 33% gain in memory usage (but lowering the memory bandwidth by fetching from smaller sized textures when needed).
 
+Adding compressed texture in Rajawali is similar to adding a regular Bitmap as a texture.
+
+```java
+// Add a compressed texture
+mObject.addEtc1Texture(mTextureManager.addEtc1Texture(mContext.getResources().openRawResource(R.raw.texture_res_id), null, TextureType.DIFFUSE));
+
+// Add a mipmapped compressed texture for further performance gains
+mObject.addEtc1Texture(mTextureManager.addEtc1Texture(mContext, new int[] { 
+		R.raw.tex_mip_0,
+		R.raw.tex_mip_1,
+		R.raw.tex_mip_2,
+		R.raw.tex_mip_3,
+		R.raw.tex_mip_4,
+		R.raw.tex_mip_5,
+		R.raw.tex_mip_6,
+		R.raw.tex_mip_7,
+		R.raw.tex_mip_8,
+		R.raw.tex_mip_9}, TextureType.DIFFUSE));
+```
