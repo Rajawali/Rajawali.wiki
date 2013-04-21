@@ -4,6 +4,8 @@ Texture compression is the easiest way to achieve performance gains and save mem
 
 Adding compressed texture in Rajawali is similar to adding a regular Bitmap as a texture.
 
+![Texture compression comparison](http://software.intel.com/sites/default/files/8532-1.jpg)
+
 ```java
 // Add a compressed texture
 mObject.addEtc1Texture(mTextureManager.addEtc1Texture(
