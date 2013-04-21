@@ -2,11 +2,17 @@ Rajawali includes support for various methods of texture compression. The most c
 
 Texture compression is the easiest way to achieve performance gains and save memory space at the same time because the size of the texture in the case of ETC1 compression is about 6:1 ratio. The performance is gained even further by enabling mipmapping at the cost of extra 33% gain in memory usage (but lowering the memory bandwidth by fetching from smaller sized textures when needed).
 
-Adding compressed texture in Rajawali is similar to adding a regular Bitmap as a texture.
-
 Due to the limitations of handling compressed texture data in OpenGL ES 2.0 itself, automatic mipmap generation is disabled although some GPUs (e.g. Mali-400 series) allow automatic mipmap generation from ETC1 textures.
 
 ![Texture compression comparison](http://software.intel.com/sites/default/files/8532-1.jpg)
+
+When utilizing compressed textures, be sure to add the following line in the manifest to filter out devices that cannot handle ETC1 textures.
+
+```xml
+<supports-gl-texture android:name="GL_OES_compressed_ETC1_RGB8_texture" />
+```
+
+Adding compressed texture in Rajawali is similar to adding a regular Bitmap as a texture.
 
 ```java
 // Add a compressed texture
