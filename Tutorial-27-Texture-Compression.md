@@ -4,6 +4,8 @@ Texture compression is the easiest way to achieve performance gains and save mem
 
 Adding compressed texture in Rajawali is similar to adding a regular Bitmap as a texture.
 
+Due to the limitations of handling compressed texture data in OpenGL ES 2.0 itself, automatic mipmap generation is disabled although some GPUs (e.g. Mali-400 series) allow automatic mipmap generation from ETC1 textures.
+
 ![Texture compression comparison](http://software.intel.com/sites/default/files/8532-1.jpg)
 
 ```java
