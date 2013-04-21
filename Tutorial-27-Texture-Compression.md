@@ -7,7 +7,7 @@ Adding compressed texture in Rajawali is similar to adding a regular Bitmap as a
 ```java
 // Add a compressed texture
 mObject.addEtc1Texture(mTextureManager.addEtc1Texture(
-		mContext.getResources().openRawResource(R.raw.texture_res_id), 
+		mContext.getResources().openRawResource(R.raw.tex), 
 		null,
 		TextureType.DIFFUSE));
 
