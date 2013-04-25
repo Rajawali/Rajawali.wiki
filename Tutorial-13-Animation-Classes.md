@@ -1,11 +1,14 @@
-Rajawali's animation classes resemble Android’s View animation classes but they’re not 100% the same.
+NOTE: Rajawali's animation system has gone through a major overhaul and some classes have been removed completely. The documentation below has been updated to reflect the new animation system. 
+
+Rajawali's animation classes resemble Android’s View animation classes but they’re not 100% the same. They are now handled by the OpenGL thread in `RajawaliRenderer` and must be registered with the renderer in order to be updated. This makes the animations now thread safe, eliminating the cause of numerous animation related bugs.
 
 Here’s an overview:
 * `Animation3DQueue`: a sequence of animations
-* `RotateAnimation`: rotate an object around its axis
-* `ScaleAnimation`: scale an object
-* `TranslateAnimation`: translate an object
-* `RotateAroundAnimation`: rotate an object around a specific point
+* `ColorAnimation3D`: animates the vertex color (including alpha) of a `BaseObject3D` instance
+* `EllipticalOrbitAnimation3D`: rotate an object around a specific point, optionally with eccentricity
+* `RotateAnimation3D`: rotate an object around its axis
+* `ScaleAnimation3D`: scale an object
+* `TranslateAnimation3D`: translate an object
 
 Here’s how a rotate animation is set up:
 ```
@@ -16,10 +19,11 @@ Animation3D anim = new RotateAnimation3D(new Number3D(90, 180, 270));
 anim.setDuration(2000);
 // -- pass in the 3D object that should be animated. This could also be the camera or a lamp.
 anim.setTransformable3D(mMonkey);
-// -- set the repeat count. this can be the number of repeats or Animation3D.INFINITE.
-anim.setRepeatCount(Animation3D.INFINITE);
+// -- set the repeat count. This is ignored if the repeat mode is a variant of infinite.
+anim.setRepeatCount(10);
 // -- set the repeat mode. Animation3D.REVERSE reverses the animation, Animation3D.RESTART
-//    restarts the animation from its original values.
+//    restarts the animation from its original values. Each reversal counts as a repeat so 
+//    here we will have 5 complete cycles.
 anim.setRepeatMode(Animation3D.REVERSE);
 // -- set the interpolation mode. This uses the Android framework's interpolators which can
 //    be AccelerateDecelerateInterpolator, AccelerateInterpolator, AnticipateInterpolator,
@@ -75,14 +79,6 @@ anim.setDuration(2000);
 anim.setTransformable3D(mMonkey);
 anim.setInterpolator(new BounceInterpolator());
 anim.setRepeatCount(3);
-queue.addAnimation(anim);
-
-anim = new RotateAroundAnimation3D(new Number3D(), Axis.Z, 3, 1);
-anim.setInterpolator(new LinearInterpolator());
-anim.setDuration(2000);
-anim.setRepeatMode(Animation3D.REVERSE);
-anim.setRepeatCount(Animation3D.INFINITE);
-anim.setTransformable3D(mMonkey);
 queue.addAnimation(anim);
 
 queue.start();
