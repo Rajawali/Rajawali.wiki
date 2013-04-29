@@ -24,14 +24,14 @@ anim.setRepeatCount(10);
 // -- set the repeat mode. Animation3D.REVERSE reverses the animation, Animation3D.RESTART
 //    restarts the animation from its original values. Each reversal counts as a repeat so 
 //    here we will have 5 complete cycles.
-anim.setRepeatMode(Animation3D.REVERSE);
+anim.setRepeatMode(Animation3D.RepeatMode.REVERSE);
 // -- set the interpolation mode. This uses the Android framework's interpolators which can
 //    be AccelerateDecelerateInterpolator, AccelerateInterpolator, AnticipateInterpolator,
 //    AnticipateOvershootInterpolator, BounceInterpolator, CycleInterpolator, DecelerateInterpolator,
 //    LinearInterpolator or OvershootInterpolator
 anim.setInterpolator(new BounceInterpolator());
 // -- start the animation.
-anim.start();
+anim.play();
 ```
 You can also add a listener to the animation:
 ```
@@ -60,7 +60,7 @@ Animation3D anim = new ScaleAnimation3D(new Number3D(1.6f, .8f, 1));
 anim.setInterpolator(new LinearInterpolator());
 anim.setDuration(1000);
 anim.setRepeatCount(3);
-anim.setRepeatMode(Animation3D.REVERSE);
+anim.setRepeatMode(Animation3D.RepeatMode.REVERSE);
 anim.setTransformable3D(mMonkey);
 queue.addAnimation(anim);
 
@@ -81,7 +81,7 @@ anim.setInterpolator(new BounceInterpolator());
 anim.setRepeatCount(3);
 queue.addAnimation(anim);
 
-queue.start();
+queue.play();
 ```
 The `TranslateAnimation3D` class also accepts a `BezierPath3D` instance:
 ```
@@ -116,14 +116,14 @@ yellowBezierPath.addPoint(
 Animation3D redAnim = new TranslateAnimation3D(redBezierPath);
 redAnim.setDuration(2000);
 redAnim.setRepeatCount(Animation3D.INFINITE);
-redAnim.setRepeatMode(Animation3D.REVERSE);
+redAnim.setRepeatMode(Animation3D.RepeatMode.REVERSE);
 redAnim.setTransformable3D(redSphere);
-redAnim.start();
+redAnim.play();
 
 Animation3D yellowAnim = new TranslateAnimation3D(yellowBezierPath);
 yellowAnim.setDuration(3800);
 yellowAnim.setRepeatCount(Animation3D.INFINITE);
-yellowAnim.setRepeatMode(Animation3D.REVERSE);
+yellowAnim.setRepeatMode(Animation3D.RepeatMode.REVERSE);
 yellowAnim.setTransformable3D(yellowSphere);
-yellowAnim.start();
+yellowAnim.play();
 ```
