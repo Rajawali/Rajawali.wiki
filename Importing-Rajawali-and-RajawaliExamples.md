@@ -20,7 +20,7 @@ Whether you choose to clone or download, you should probably will want to use on
 
 [Rajawali Tags] (https://github.com/MasDennis/Rajawali/tags)
 
-[RajawaliExamples](https://github.com/MasDennis/RajawaliExamples/tags)
+[RajawaliExamples Tags](https://github.com/MasDennis/RajawaliExamples/tags)
 
 ### Importing
 With a copy of each project on your local drive you can now import these projects into Eclipse.
