@@ -16,7 +16,7 @@ You can download or clone the projects from their main repository pages:
 
 [RajawaliExamples](https://github.com/MasDennis/RajawaliExamples)
 
-Whether you choose to clone or download, you should probably will want to use one of the release tags. The `master` branch of both the library and examples is used for development and should be considered unstable for production code. When we release a stable version, it will be tagged. If you are cloning, you can simply checkout a tag. If you are downloading a copy, you can find the tag zips here:
+Whether you choose to clone or download, you probably will want to use one of the release tags. The `master` branch of both the library and examples is used for development and should be considered unstable for production code. When we release a stable version, it will be tagged. If you are cloning, you can simply checkout a tag. If you are downloading a copy, you can find the tag zips here:
 
 [Rajawali Tags] (https://github.com/MasDennis/Rajawali/tags)
 
