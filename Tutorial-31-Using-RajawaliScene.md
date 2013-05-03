@@ -183,18 +183,19 @@ Great! No we have two scenes, with two cameras each. Now what? Now you can have 
 
 ```java
 public void nextCamera() {
-		if (getCurrentCamera().equals(mCamera1)) {
-			getCurrentScene().switchCamera(mCamera2);
-		} else {
-			getCurrentScene().switchCamera(mCamera1);
-		}
+	if (getCurrentCamera().equals(mCamera1)) {
+		getCurrentScene().switchCamera(mCamera2);
+	} else {
+		getCurrentScene().switchCamera(mCamera1);
 	}
+}
 	
-	public void nextScene() {
-		if (getCurrentScene().equals(mScene1)) {
-			switchScene(mScene2);
-		} else {
-			switchScene(mScene1);
-		}
+public void nextScene() {
+	if (getCurrentScene().equals(mScene1)) {
+		switchScene(mScene2);
+	} else {
+		switchScene(mScene1);
 	}
+}
 ```
+How you implement these methods and what you do with them has a lot of possibilities. Hopefully this information will help you through the transition from old to new and provide you with the information necessary to begin exploring the new scene capabilities. 
