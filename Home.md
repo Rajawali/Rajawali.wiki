@@ -39,4 +39,4 @@ Or check out many of the [apps created using Rajawali](https://github.com/MasDen
 27. [Texture Compression](https://github.com/MasDennis/Rajawali/wiki/Tutorial-27-Texture-Compression)
 28. [Transparent Textures](https://github.com/MasDennis/Rajawali/wiki/Tutorial-28-Transparent-Textures)
 29. [Skeletal Animation](https://github.com/MasDennis/Rajawali/wiki/Tutorial-29-Skeletal-Animation)
-30. [Creating a Day Dream](https://github.com/MasDennis/Rajawali/wiki/30.-Creating-a-Day-Dream)
+30. [Creating a Day Dream](https://github.com/MasDennis/Rajawali/wiki/Tutorial-30-Creating-a-Day-Dream)
