@@ -105,7 +105,7 @@ replaceAndSwitchCamera(getCurrentCamera(), chaseCamera);
 
 So that pretty well covers updating...but how do we utilize the new features? This is incredibly powerful and requires some creativity on your part but I have provided a simple example `RajawaliSceneRenderer` in the RajawaliExamples project. For discussion purposes I will include some snippets here, please look at the code for comments explaining it. First, the `initScene()` method:
 
-```
+```java
 protected void initScene() {
 	mCamera1 = getCurrentCamera(); //We will utilize the initial camera
 	mCamera1.setPosition(0, 0, 20);
@@ -157,8 +157,6 @@ protected void initScene() {
 	mInitialCube.setPosition(0, 1, 0);
 	mInitialCube.setRotation(45f, 45f, 45f);
 
-	mSpheres.add(mInitialSphere); //Keep a local list for our purposes
-	mCubes.add(mInitialCube); //Keep a local list for our purposes
 	mScene1.addChild(mInitialCube); //Add our cube to scene 1
 	mScene2.addChild(mInitialSphere); //Add our sphere to scene 2
 
@@ -180,4 +178,23 @@ protected void initScene() {
 	//Add scene 2 to the renderer
 	addScene(mScene2);
 }
+```
+Great! No we have two scenes, with two cameras each. Now what? Now you can have methods to switch them around:
+
+```java
+public void nextCamera() {
+		if (getCurrentCamera().equals(mCamera1)) {
+			getCurrentScene().switchCamera(mCamera2);
+		} else {
+			getCurrentScene().switchCamera(mCamera1);
+		}
+	}
+	
+	public void nextScene() {
+		if (getCurrentScene().equals(mScene1)) {
+			switchScene(mScene2);
+		} else {
+			switchScene(mScene1);
+		}
+	}
 ```
