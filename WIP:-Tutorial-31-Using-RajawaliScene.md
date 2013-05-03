@@ -13,3 +13,23 @@ Rajawali has recently gained a powerful new tool: `RajawaliScene`.
 - Post processing filters no longer work. A fix is in development for this and will allow for much more sophisticated effects. Please see [Issue #648](https://github.com/MasDennis/Rajawali/issues/648) for more information.
 
 ### The Details
+
+First, lets look at how to update old scenes to work with the new library. Below is the `initScene()` method from RajawaliExamples Basic Example (#1):
+
+```java
+protected void initScene() {
+		mLight = new DirectionalLight(1f, 0.2f, -1.0f); // set the direction
+		mLight.setColor(1.0f, 1.0f, 1.0f);
+		mLight.setPower(2);
+
+		Bitmap bg = BitmapFactory.decodeResource(mContext.getResources(), R.drawable.earthtruecolor_nasa_big);
+		DiffuseMaterial material = new DiffuseMaterial();
+		mSphere = new Sphere(1, 18, 18);
+		mSphere.setMaterial(material);
+		mSphere.addLight(mLight);
+		mSphere.addTexture(mTextureManager.addTexture(bg));
+		addChild(mSphere);
+
+		getCurrentCamera().setZ(4.2f); //<--This was the only change required!
+	}
+```
