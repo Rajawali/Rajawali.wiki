@@ -6,7 +6,7 @@ For first time users please see the [installation guide](https://github.com/MasD
 ## Examples
 For samples of how to implement features of Rajawali, please see the [Examples](https://github.com/MasDennis/RajawaliExamples).
 
-## App In The Wild
+## Apps In The Wild
 Or check out many of the [apps created using Rajawali](https://github.com/MasDennis/Rajawali/wiki/Made-With-Rajawali) so far
 
 ## Tutorials  
