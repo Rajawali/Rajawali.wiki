@@ -39,3 +39,4 @@ largeCanvasPlane.setMaterial(simpleMaterial);
 addChild(largeCanvasPlane);
 ```
 
+![Example of rendering](https://f.cloud.github.com/assets/1614281/483783/9bfba652-b8c8-11e2-9890-0e6bb3742813.png)
