@@ -34,3 +34,7 @@ mObject.addEtc1Texture(mTextureManager.addEtc1Texture(mContext, new int[] {
 		R.raw.tex_mip_8,
 		R.raw.tex_mip_9}, TextureType.DIFFUSE));
 ```
+
+There are many ways to create compressed textures, and a simple Google search will reveal a long list of tools. One of the most simple and industry standard tools is the [Mail Texture Compression Tool](http://malideveloper.arm.com/develop-for-mali/mali-gpu-texture-compression-tool/) and it is highly recommended. Files created with this tool should be saved as PKM format.
+
+A caveat when using ETC1 is that it does not support alpha channels, so instead you should output a separate compressed file of the alpha channel for your transparent textures. Then you can employ `AlphaMasking` simply by adding both textures to your object and flagging the alpha texture a `TextureType.ALPHA`
