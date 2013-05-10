@@ -6,6 +6,10 @@ In order to do this you first have to set the permission in AndroidManifest.xml:
 ```
 <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE"/>
 ```
+If you are supporting Android 4.2.2 you will also need:
+```
+<uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE"/>
+```
 The .obj model can be loaded and turned into a serialized file:
 ```
 	MeshExporter exporter = new MeshExporter(myBaseObject3D);
