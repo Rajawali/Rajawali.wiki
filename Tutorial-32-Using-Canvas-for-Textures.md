@@ -1,12 +1,12 @@
 Canvas can be used to modify mutable bitmaps giving you a convenient way to modify or create new textures at any time.
 
 Canvas must be provided a mutable bitmap for this to work. To create a mutable bitmap simply use the static method in the bitmap class.
-```Java
+```java
 Bitmap mutableBitmap = Bitmap.createBitmap(256, 256, Bitmap.Config.RGB_565);
 ```
 
 Now you will need to create a canvas and give it the mutable bitmap to use for drawing.
-```Java
+```java
 Canvas canvas = new Canvas(mutableBitmap );
 canvas.drawColor(Color.WHITE);
 ```
@@ -14,7 +14,7 @@ canvas.drawColor(Color.WHITE);
 And that is all there is to it. You have now created and modified a bitmap that is 256 x 256 and completely white. Simply load it as your texture on a plane or model and behold, a white texture is displayed.
 
 For your convenience, here is a sample of what all the steps might look like for you:
-```Java
+```java
 // Create a bitmap to draw to
 final Bitmap generatedBitmap = Bitmap.createBitmap(256, 256, Bitmap.Config.RGB_565);
 
