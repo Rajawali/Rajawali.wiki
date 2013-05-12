@@ -20,7 +20,7 @@ Real applications made with Rajawali.
 [![Cube Complex Live Wallpaper](http://www.rozengain.com/files/rajawali/cube_complex_live_wallpaper.png)](https://play.google.com/store/apps/details?id=com.ToxicBakery.lwp.cubecomplexfree)
 
 ### Device Info 2020 HD Live Wallpaper
-[![Device Info 2020 HD Live Wallpaper](http://s16.postimg.org/kgaxdcadx/icon1024full.png)](https://play.google.com/store/apps/details?id=hu.lacas.hardwareinfo.mywallpaper)
+[![Device Info 2020 HD Live Wallpaper](http://s16.postimg.org/kgaxdcadx/icon1024full.png)](https://play.google.com/store/apps/details?id=com.raffle.deviceInfo.mywallpaper)
 
 
 ### F5E Tiger
