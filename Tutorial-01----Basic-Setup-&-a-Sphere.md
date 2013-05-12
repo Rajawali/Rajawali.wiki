@@ -18,7 +18,7 @@ extends Activity
 ```
 into
 ```
-extends RajawaliFragmentActivity
+extends RajawaliActivity
 ```
 Right click on the `rajawali.tutorials` package in the package explorer and choose “New > Class”. Name the class `RajawaliTutorial1Renderer` and choose `RajawaliRenderer` as the Superclass. Hit “Finish”.
 
