@@ -48,16 +48,13 @@ Create a new folder under /res/ called drawable-nodpi and place your texture the
 Next we are going to create a simple sphere and a texture.
 First add a class variable called `mSphere` of type Sphere and add this code to the `initScene()` method:
 ``` java
-try {
-	DiffuseMaterial material = new DiffuseMaterial();
-	material.addTexture(new Texture(R.drawable.earthtruecolor_nasa_big));
-	mSphere = new Sphere(1, 24, 24);
-	mSphere.setMaterial(material);
-	mSphere.addLight(mLight);
-	addChild(mSphere); //Queue an addition task for mSphere
-} catch (TextureException e) {
-	e.printStackTrace();
-}
+Bitmap bg = BitmapFactory.decodeResource(mContext.getResources(), R.drawable.%your_image_name_without_extension%);
+mSphere = new Sphere(1, 12, 12);
+DiffuseMaterial material = new DiffuseMaterial();
+mSphere.setMaterial(material);
+mSphere.setLight(mLight);
+mSphere.addTexture(mTextureManager.addTexture(bg));
+addChild(mSphere);
 ```
 Also set the position of the camera:
 ``` java
