@@ -13,60 +13,63 @@ Create a new project in Eclipse (Right-click in Package Explorer and choose New 
 Go to [this page](https://github.com/MasDennis/Rajawali/wiki/Importing-Rajawali-and-RajawaliExamples) for a comprehensive guide about how to set up Rajawali.
 
 Open the RajawaliTutorial1Activity class and change this line:
-```
+``` java
 extends Activity
 ```
 into
-```
+``` java
 extends RajawaliActivity
 ```
 Right click on the `rajawali.tutorials` package in the package explorer and choose “New > Class”. Name the class `RajawaliTutorial1Renderer` and choose `RajawaliRenderer` as the Superclass. Hit “Finish”.
 
 Add the constructor and set the frame rate:
 
-```
+``` java
 public RajawaliTutorial1Renderer(Context context)
 {
 	super(context);
-	setFrameRate(30);
+	setFrameRate(60);
 }
 ```
  
 Override the `initScene()` method. This is where we’ll set up our 3D scene.
-```
+``` java
 public void initScene() { }
 ```
-Add a new class variable called `mLight` and add the following code to the `onSurfaceCreated()` method:
+Add a new class variable called `mLight` and add the following code to the `initScene()` method:
 
-```
-mLight = new DirectionalLight(1f, 0.2f, 1.0f); // set the direction
+``` java
+mLight = new DirectionalLight(1f, 0.2f, -1.0f); // set the direction
 mLight.setPower(2);
 ```
 
 Create a new folder under /res/ called drawable-nodpi and place your texture there.
 
 Next we are going to create a simple sphere and a texture.
-First add a class variable called `mSphere` of type Sphere and add this code to the `onSurfaceCreated()` method:
-```
-Bitmap bg = BitmapFactory.decodeResource(mContext.getResources(), R.drawable.%your_image_name_without_extension%);
-mSphere = new Sphere(1, 12, 12);
-DiffuseMaterial material = new DiffuseMaterial();
-mSphere.setMaterial(material);
-mSphere.setLight(mLight);
-mSphere.addTexture(mTextureManager.addTexture(bg));
-addChild(mSphere);
+First add a class variable called `mSphere` of type Sphere and add this code to the `initScene()` method:
+``` java
+try {
+	DiffuseMaterial material = new DiffuseMaterial();
+	material.addTexture(new Texture(R.drawable.earthtruecolor_nasa_big));
+	mSphere = new Sphere(1, 24, 24);
+	mSphere.setMaterial(material);
+	mSphere.addLight(mLight);
+	addChild(mSphere); //Queue an addition task for mSphere
+} catch (TextureException e) {
+	e.printStackTrace();
+}
 ```
 Also set the position of the camera:
-```
-mCamera.setZ(-4.2f);
+``` java
+getCurrentCamera.setZ(4.2f);
 ```
 The last thing to do is create an instance of this renderer in our main activity. Open the `RajawaliTutorial1Activity` class and add the `mRenderer` class variable:
-`
+``` java
 private RajawaliTutorial1Renderer mRenderer; 
-`
+```
 And finally, change the onCreate() method to:
 
-```
+``` java
 @Override public void onCreate(Bundle savedInstanceState) {
 	super.onCreate(savedInstanceState);
 	mRenderer = new RajawaliTutorial1Renderer(this);
@@ -78,7 +81,7 @@ Build and launch and behold the sphere!
 
 Let’s make this a bit less boring and add some animation.
 Go back to the `RajawaliTutorial1Renderer` class and override the `onDrawFrame()` method and add y-axis rotation:
-```
+``` java
 @Override public void onDrawFrame(GL10 glUnused) {
 	super.onDrawFrame(glUnused);
 	mSphere.setRotY(mSphere.getRotY() + 1);
