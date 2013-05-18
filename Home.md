@@ -9,6 +9,11 @@ For samples of how to implement features of Rajawali, please see the [Examples](
 ## Apps In The Wild
 Or check out many of the [apps created using Rajawali](https://github.com/MasDennis/Rajawali/wiki/Made-With-Rajawali) so far
 
+## Join The Community
+Join the community on G+ to stay up to date on recent releases and learn about important changes in the framework.
+
+[Google+ Rajawali 3D Framework](https://plus.google.com/u/0/communities/116529974266844528013)
+
 ## Tutorials  
 1. [Basic Setup & a Sphere](https://github.com/MasDennis/Rajawali/wiki/Tutorial-01----Basic-Setup-&-a-Sphere)  
 2. [Creating a Live Wallpaper and Importing a Model](https://github.com/MasDennis/Rajawali/wiki/Tutorial-02-Creating-a-Live-Wallpaper-and-Importing-a-Model)  
