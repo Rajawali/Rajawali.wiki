@@ -47,3 +47,4 @@ Join the community on G+ to stay up to date on recent releases and learn about i
 30. [Creating a Day Dream](https://github.com/MasDennis/Rajawali/wiki/Tutorial-30-Creating-a-Day-Dream)
 31. [Using RajawaliScene] (https://github.com/MasDennis/Rajawali/wiki/Tutorial-31-Using-RajawaliScene)
 32. [Using Canvas for Textures] (https://github.com/MasDennis/Rajawali/wiki/Tutorial-32-Using-Canvas-for-Textures)
+33. [Creating a Texture Atlas] (https://github.com/MasDennis/Rajawali/wiki/Tutorial-33-Texture-Atlas)
