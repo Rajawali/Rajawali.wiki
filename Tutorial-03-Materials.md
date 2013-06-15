@@ -2,7 +2,7 @@
 A basic material is just a color or a texture without any lighting enabled. This renders a green cube:
 ```
 SimpleMaterial simple = new SimpleMaterial();
-simple.setUseColor(true);
+simple.setUseSingleColor(true);
 mCube.setMaterial(simple);
 mCube.setColor(0xff009900);
 ```
