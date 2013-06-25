@@ -2,7 +2,7 @@
 A basic material is just a color or a texture without any lighting enabled. This renders a green cube:
 ```
 SimpleMaterial simple = new SimpleMaterial();
-simple.setUseSingleColor(true);
+simple.setUseColor(true);
 mCube.setMaterial(simple);
 mCube.setColor(0xff009900);
 ```
@@ -22,7 +22,7 @@ mLight.setPosition(0, 5, -3);
 
 GouraudMaterial gouraud = new GouraudMaterial();
 gouraud.setSpecularColor(0xffffff00); // yellow
-gouraud.setUseSingleColor(true);
+gouraud.setUseColor(true);
 mCube.setMaterial(gouraud);
 mCube.addLight(mLight);
 ```
@@ -32,9 +32,9 @@ Use this material to get nice specular highlights. See [this article](http://en.
 ```
 PhongMaterial phong = new PhongMaterial();
 phong.setSpecularColor(0xffffffff); // white
-phong.setAmbientColor(0xffffff00); // yellow
+phong.setAmbientcolor(0xffffff00); // yellow
 phong.setShininess(0.5f);
-phong.setUseSingleColor(true);
+phong.setUseColor(true);
 mCube.setMaterial(phong);
 mCube.addLight(mLight);
 ```
@@ -93,7 +93,7 @@ It can be combined with either a color:
 ```
 SphereMapMaterial material = new SphereMapMaterial();
 material.setSphereMapStrength(2);
-material.setUseSingleColor(true);
+material.setUseColor(true);
 
 Bitmap sphereMap = BitmapFactory.decodeResource(mContext.getResources(), R.drawable.my_sphere_map);
 
