@@ -70,5 +70,5 @@ Real applications made with Rajawali.
 ##Games
 
 ### 3D Russian Roulette
-[![3D Russian Roulette](https://lh5.ggpht.com/Ptvu13iyU04y6y78i_wLlzG76EGEiYK5Eq-xZP0gHfIQx0IGmDihzzvIvF3FKEoNy8Tr)]
+[![3D Russian Roulette](https://lh3.ggpht.com/0wiHWYjEO5Zdk6FYRcJOZKabqGAofO_SNO6kW195_GCvT8zi5TGgnZGyuG1in1XAjVg)]
 (https://play.google.com/store/apps/details?id=com.talha.rroulette3d)
