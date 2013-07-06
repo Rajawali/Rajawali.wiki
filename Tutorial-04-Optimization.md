@@ -13,7 +13,7 @@ If you are supporting Android 4.2.2 you will also need:
 The .obj model can be loaded and turned into a serialized file:
 ```
 	MeshExporter exporter = new MeshExporter(myBaseObject3D);
-	exporter.export("myBaseObject3Dname.ser", ExportType.SERIALIZED);
+	exporter.export("myBaseObject3Dname", ExportType.SERIALIZED);
 ```
 When this is done the code and the .obj file can be discarded. The serialized file is written to the sd card and should be copied into to your resources folder (res/raw). The serialized model is now ready to be loaded into your application:
 ```
