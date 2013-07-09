@@ -18,6 +18,9 @@ The parameters are: `int atlasWidth`, `int atlasHeight`, `int Padding`, `boolean
 If `SubFolder` is blank/null the root of `assets` will be used.
 `Padding` creates space around each packed texture in case you have troubles with the border edges of your tiles.
 
+
+Compression is not currently supported, so the flag is for future expansion.
+
 <b>From Resources</b>
 If you prefer to use resources you can bundle them up into an array and pack them.
 
@@ -29,10 +32,10 @@ The parameters are: `int atlasWidth`, `int altasHeight`, `int padding`, `boolean
 Compression is not currently supported, so the flag is for future expansion.
 
 <h3>Retrieval</h3>
-Once packed you will need to be able to retrieve textures for use on your objects. To most simply achieve this I have added the functionality to `BaseObject3D`. This allows the developer to retrieve the target texture in one step.
+Once packed you will need to be able to retrieve textures for use on your objects. To most simply achieve this the retrieval functionality is integrated into `BaseObject3D`. This allows the developer to retrieve the target texture in one step.
 
 `BaseObject3D.setAtlasTile("myTexture", mAtlas);`
 
-Parameters are: string originalTextureName, TextureAtlas targetAtlas
+Parameters are: `string targetTextureName`, `TextureAtlas targetAtlas`
 
 This function also scales/transforms the object UVs to correspond to the textures position on the atlas page.
