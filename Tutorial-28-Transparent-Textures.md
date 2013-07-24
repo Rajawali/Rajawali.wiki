@@ -81,14 +81,14 @@ addChild(plane2);
 So what's wrong with this picture? Exactly. The ordering is wrong again. This is because we left the `setTransparent()` method call in there. This disabled depth buffer writing. So lets remove these calls.
 ``` java
 Plane plane1 = new Plane();
-plane1.setMaterial(new SimpleMaterial(AMaterial.ALPHA_MASKING)));
+plane1.setMaterial(new SimpleMaterial(AMaterial.ALPHA_MASKING));
 plane1.addTexture(mTextureManager.addTexture(
 		BitmapFactory.decodeResource(mContext.getResources(), R.drawable.newcastle)));
 plane1.setPosition(-.2f, -.3f, 2.5f);
 addChild(plane1);
 
 Plane plane2 = new Plane();
-plane2.setMaterial(new SimpleMaterial(AMaterial.ALPHA_MASKING)));
+plane2.setMaterial(new SimpleMaterial(AMaterial.ALPHA_MASKING));
 plane2.addTexture(mTextureManager.addTexture(
 		BitmapFactory.decodeResource(mContext.getResources(), R.drawable.arrogant_bastard)));
 plane2.setPosition(.2f, .2f, 2);
