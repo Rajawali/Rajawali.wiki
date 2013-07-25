@@ -107,7 +107,7 @@ try {
 
 Also set the position of the camera:
 ``` java
-getCurrentCamera.setZ(4.2f);
+getCurrentCamera().setZ(4.2f);
 ```
 The last thing to do is create an instance of this renderer in our main activity. Open the `RajawaliTutorial1Activity` class and add the `mRenderer` class variable:
 ``` java
