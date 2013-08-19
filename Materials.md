@@ -14,7 +14,6 @@ material.setColor(0xffff0000);
 Material material = new Material();
 material.setColor(Color.RED);
 material.enableLighting(true);
-material.setLights(lights);
 material.setDiffuseMethod(new DiffuseMethod.Lambert());
 ```
 
@@ -23,7 +22,6 @@ material.setDiffuseMethod(new DiffuseMethod.Lambert());
 Material material = new Material();
 material.setColor(Color.RED);
 material.enableLighting(true);
-material.setLights(lights);
 material.setDiffuseMethod(new DiffuseMethod.Lambert());
 material.setSpecularMethod(new SpecularMethod.Phong());
 ```
@@ -49,24 +47,58 @@ texture.setInfluence(.5f);
 material.addTexture(texture);
 ```
 
-// color influence is only used when textures are used
-// in this case it specifies that 20% of the color should
-// be used in the final color
-material.setColorInfluence(.2f);
+## Using a diffuse texture with diffuse lighting and specular highlights
+```java
+Material material = new Material();
+material.addTexture(new Texture("earth", R.drawable.earth_diffuse));
 material.enableLighting(true);
-material.setLights(lights);
 material.setDiffuseMethod(new DiffuseMethod.Lambert());
 material.setSpecularMethod(new SpecularMethod.Phong());
+```
 
-Texture tex1 = new Texture("earth", R.drawable.earth_diffuse);
-// this texture's color influence (40%)
-tex1.setInfluence(.4f);
-Texture tex2 = new Texture("camden", R.drawable.camden_town_alpha);
-// this texture's color influence (40%)
-tex2.setInfluence(.4f);
+## Mixing two diffuse textures
+```java
+Material material = new Material();
+Texture texture1 = new Texture("earth", R.drawable.earth_diffuse);
+// -- Use 50% of this texure
+texture1.setInfluence(.5f);
+material.addTexture(texture1);
+Texture texture2 = new Texture("clouds", R.drawable.earth_clouds);
+// -- Use 50% of this texture
+texture2.setInfluence(.5f);
+material.addTexture(texture2);
+```
 
-// you can add as many diffuse textures as you'd like
-material.addTexture(tex1);
-material.addTexture(tex2);
+## Using a normal map
+```java
+Material material = new Material();
+material.addTexture(new Texture("earth", R.drawable.earth_diffuse));
+material.addTexture(new NormalMapTexture("earthNormal", R.drawable.earth_normal));
+// -- Note that you can also set the normal map's strength through the setInfluence(float) setter
+material.enableLighting(true);
+material.setDiffuseMethod(new DiffuseMethod.Lambert());
+material.setSpecularMethod(new SpecularMethod.Phong(0xeeeeee, 200));
+```
 
-sphere.setMaterial(material);
+## Repeating textures
+```java
+Material material = new Material();
+Texture texture = new Texture("earth", R.drawable.earth_diffuse);
+texture.setWrapType(WrapType.REPEAT);
+// -- Repeat 10 times in the U/X direction and 5 times in the V/Y direction
+texture.setRepeat(10, 5);
+material.addTexture(texture);
+```
+
+## Texture offset
+```java
+Material material = new Material();
+Texture texture = new Texture("earth", R.drawable.earth_diffuse);
+// -- This has to be set explicitly because of shader optimization considerations
+texture.enableOffset(true);
+// -- Set the offsets in the U/X directions and V/Y directions. These are normalized coordinates so
+//    they represent a 10% shift in the U/X direction and a 30% shift in the V/Y direction.
+texture.setOffset(.1f, .3f);
+// -- Note that the offset can be animated by changing the values on each frame in the onDrawFrame()
+//    method in your renderer class.
+```
