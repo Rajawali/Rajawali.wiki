@@ -102,3 +102,42 @@ texture.setOffset(.1f, .3f);
 // -- Note that the offset can be animated by changing the values on each frame in the onDrawFrame()
 //    method in your renderer class.
 ```
+
+## Environment Cube Map
+```java
+Material material = new Material();
+int[] cubemaps = new int[6];
+cubemaps[0] = R.drawable.posx;
+cubemaps[1] = R.drawable.negx;
+cubemaps[2] = R.drawable.posy;
+cubemaps[3] = R.drawable.negy;
+cubemaps[4] = R.drawable.posz;
+cubemaps[5] = R.drawable.negz;
+CubeMapTexture texture = new CubeMapTexture("cubemaps", cubemaps);
+material.addTexture(texture);
+```
+
+## Environment Sphere Map
+```java
+Material material = new Material();
+SphereMapTexture texture = new SphereMapTexture("sphereMap", R.drawable.sphere_map);
+material.addTexture(texture);
+```
+
+## Environment Sphere Map Combined With Color and a Diffuse Texture
+```java
+Material material = new Material();
+material.setUseColor(Color.ORANGE);
+// -- use 30% plain orange color
+material.setColorInfluence(.3f);
+
+SphereMapTexture sphereMapTexture = new SphereMapTexture("sphereMap", R.drawable.sphere_map);
+// -- use 30% of the environment sphere map
+sphereMapTexture.setInfluence(.3f);
+material.addTexture(sphereMapTexture);
+
+Texture texture = new Texture("myTexture", R.drawable.my_texture);
+// -- use 40% of the diffuse texture
+texture.setInfluence(.4f);
+material.addTexture(texture);
+```
