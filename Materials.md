@@ -141,3 +141,23 @@ Texture texture = new Texture("myTexture", R.drawable.my_texture);
 texture.setInfluence(.4f);
 material.addTexture(texture);
 ```
+
+### Diffuse Texture & Specular Map
+```java
+Material material = new Material();
+// -- add a diffuse texture
+material.addTexture(new Texture("earth", R.drawable.earth_diffuse));
+// -- add a specular map
+material.addTexture(new SpecularMapTexture("earthSpec", R.drawable.earth_specular));
+```
+
+### Diffuse Texture, Specular Map & Normal Map
+```java
+Material material = new Material();
+// -- add a diffuse texture
+material.addTexture(new Texture("earthDiff", R.drawable.earth_diffuse));
+// -- add a specular map
+material.addTexture(new SpecularMapTexture("earthSpec", R.drawable.earth_specular));
+// -- add a normal map
+material.addTexture(new NormalMapTexture("earthNorm", R.drawable.earth_normal));
+```
