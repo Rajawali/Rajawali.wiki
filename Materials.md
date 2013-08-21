@@ -161,3 +161,13 @@ material.addTexture(new SpecularMapTexture("earthSpec", R.drawable.earth_specula
 // -- add a normal map
 material.addTexture(new NormalMapTexture("earthNorm", R.drawable.earth_normal));
 ```
+
+### Diffuse Texture & Alpha Map
+```java
+Material material = new Material();
+Texture texture = new Texture("earth", R.drawable.earth_diffuse);
+material.addTexture(texture);
+
+AlphaMapTexture alphaMap = new AlphaMapTexture("alphaMap", R.drawable.camden_town_alpha);
+material.addTexture(alphaMap);
+```
