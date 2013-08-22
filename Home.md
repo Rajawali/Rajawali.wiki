@@ -48,3 +48,4 @@ Join the community on G+ to stay up to date on recent releases and learn about i
 31. [Using RajawaliScene] (https://github.com/MasDennis/Rajawali/wiki/Tutorial-31-Using-RajawaliScene)
 32. [Using Canvas for Textures] (https://github.com/MasDennis/Rajawali/wiki/Tutorial-32-Using-Canvas-for-Textures)
 33. [Creating a Texture Atlas] (https://github.com/MasDennis/Rajawali/wiki/Tutorial-33-Texture-Atlas)
+34. [AWD File Parsing] (https://github.com/MasDennis/Rajawali/wiki/Tutorial-34-AWD-File-Parsing)
