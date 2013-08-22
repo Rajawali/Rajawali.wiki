@@ -1,10 +1,9 @@
-## EXPERIMENTAL
-AWD parsing is a planned feature, currently non functional, for the Rajawali engine to normalize models and to permit use of more tools for export like 3DS Max. The Max exporter for Away 3D has a large community supporting it and the export options are extremely simple reducing the learning curve for artists and developers new to Rajawali. To learn more about the AWD format, please read the [latest AWD specification](https://github.com/awaytools/awd-sdk/tree/master/docs).
+AWD parsing is an active development feature for the Rajawali engine to normalize models and to permit use of more tools for export like 3DS Max. The Max exporter for Away 3D has a large community supporting it and the export options are extremely simple reducing the learning curve for artists and developers new to Rajawali. To learn more about the AWD format, please read the [latest AWD specification](https://github.com/awaytools/awd-sdk/tree/master/docs).
 
 To test the latest AWD implementation, please use the following branch.
 https://github.com/MasDennis/Rajawali/tree/AWD-Continuation
 
-## Convert Models to AWD
+## Convert Models to AWD Using Away Builder
 The Away3D team has built an excellent tool for converting many common formats to AWD format. Many of their are more robust than the ones provided in Rajawali allowing you an easy way to convert models to a Rajawali friendly format. You can download the latest [Away Builder source](https://github.com/awaytools/AwayBuilder) or get [Away Builder](http://away3d.com/awaybuilder/) in an installer form from their site.
 
 ## Exporting From Max
