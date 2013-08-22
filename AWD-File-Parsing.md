@@ -11,15 +11,9 @@ Get the Max plugin here: [AWD Max Plugin](https://code.google.com/p/awd/download
 
 After installing the max plugin, you can now export existing models as part of the normal export menu in File > Export. When exporting it is important that you do not select a compression option as such the type should be set to 'None'. A plethora of other options exist in the export which you will need to understand and choose based on your needs. Not all options will be supported, a comprehensive list will be made when appropriate.
 
-## Importing To Rajawali
+## Rendering The Model
 AWD parsing is identical to the use of other parsing formats in Rajawali. You only need to instantiate the parser with an instance of the renderer and provide the resource or file path to the model. As with other parsers, you then only need to call the parse method and be sure to handle exceptions.
 
-```java
-	AWDParser parser = new AWDParser(this, R.raw.moodel);
-	parser.parse();
-```
-
-## Rendering The Model
 **From a resource**
 ```java
 	AWDParser parser = new AWDParser(getContext().getResources(), mTextureManager,
