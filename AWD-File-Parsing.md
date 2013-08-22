@@ -16,22 +16,19 @@ After installing the max plugin, you can now export existing models as part of t
 AWD parsing is identical to the use of other parsing formats in Rajawali. You only need to instantiate the parser with an instance of the renderer and provide the resource or file path to the model. As with other parsers, you then only need to call the parse method and be sure to handle exceptions.
 
 ```java
-@Override
-protected void initScene() {
-	super.initScene();
-
-	try {
-		final AWDParser parser = new AWDParser(this, R.raw.moodel);
-		parser.parse();
-	} catch (Exception e) {
-		e.printStackTrace();
-		// Handle a parsing failure
-	}
-}
+	AWDParser parser = new AWDParser(this, R.raw.moodel);
+	parser.parse();
 ```
 
 ## Rendering The Model
-TBD
+```java
+	AWDParser parser = new AWDParser(this, new File(
+		Environment.getExternalStorageDirectory(), "somemodel.awd"));
+	parser.parse();
+	BaseObject3D obj = parser.getParsedObject();
+	// Configure the obj as needed
+	addChild(obj);
+```
 
 ## Add Custom Features
 AWD file format supports up to 65k custom block parsing. Block parsing is explained in the specification and is supported by the Rajawali AWD parser. To add a custom block parser you much extend ABlockParser and then register the class with the parser using the correct namespace and block id.
