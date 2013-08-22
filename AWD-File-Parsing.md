@@ -31,7 +31,7 @@ AWD parsing is identical to the use of other parsing formats in Rajawali. You on
 ```
 
 ## Add Custom Features
-AWD file format supports up to 65k custom block parsing. Block parsing is explained in the specification and is supported by the Rajawali AWD parser. To add a custom block parser you much extend ABlockParser and then register the class with the parser using the correct namespace and block id.
+AWD file format supports up to 65k custom blocks. Block parsing is explained in the specification and is supported by the Rajawali AWD parser. To add a custom block parser you must extend ABlockParser and then register the class with the parser using the correct namespace and block id.
 
 ```java
 public class CustomAWDParser extends AWDParser {
