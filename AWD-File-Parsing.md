@@ -20,6 +20,17 @@ AWD parsing is identical to the use of other parsing formats in Rajawali. You on
 ```
 
 ## Rendering The Model
+**From a resource**
+```java
+	AWDParser parser = new AWDParser(getContext().getResources(), mTextureManager,
+		R.raw.somemodel);
+	parser.parse();
+	BaseObject3D obj = parser.getParsedObject();
+	// Configure the obj as needed
+	addChild(obj);
+```
+
+**From a file**
 ```java
 	AWDParser parser = new AWDParser(this, new File(
 		Environment.getExternalStorageDirectory(), "somemodel.awd"));
