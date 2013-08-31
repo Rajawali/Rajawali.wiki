@@ -120,24 +120,34 @@ material.setSpecularMethod(new SpecularMethod.Phong(0xeeeeee, 200));
 ```
 
 ## Repeating textures
+
+![Texture repeating](http://www.rozengain.com/files/RajawaliWiki/as_materials_009.jpg)
+
+Repeating a texture 4 times in the U/X direction and 4 times in the V/Y direction.
+
 ```java
 Material material = new Material();
-Texture texture = new Texture("earth", R.drawable.earth_diffuse);
+Texture texture = new Texture("earth", R.drawable.de_leckere);
 texture.setWrapType(WrapType.REPEAT);
-// -- Repeat 10 times in the U/X direction and 5 times in the V/Y direction
-texture.setRepeat(10, 5);
+// -- Repeat 4 times in the U/X direction and 4 times in the V/Y direction
+texture.setRepeat(4, 4);
 material.addTexture(texture);
 ```
 
 ## Texture offset
+
+![Texture offset](http://www.rozengain.com/files/RajawaliWiki/as_materials_010.jpg)
+
+Set the texture offsets in the U/X directions and V/Y directions. These are normalized coordinates so they represent a 50% shift in the U/X direction and a 30% shift in the V/Y direction.
+
 ```java
 Material material = new Material();
 Texture texture = new Texture("earth", R.drawable.earth_diffuse);
 // -- This has to be set explicitly because of shader optimization considerations
 texture.enableOffset(true);
 // -- Set the offsets in the U/X directions and V/Y directions. These are normalized coordinates so
-//    they represent a 10% shift in the U/X direction and a 30% shift in the V/Y direction.
-texture.setOffset(.1f, .3f);
+//    they represent a 50% shift in the U/X direction and a 30% shift in the V/Y direction.
+texture.setOffset(.5f, .3f);
 // -- Note that the offset can be animated by changing the values on each frame in the onDrawFrame()
 //    method in your renderer class.
 ```
