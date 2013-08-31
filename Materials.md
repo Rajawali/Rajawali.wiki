@@ -86,19 +86,29 @@ material.setSpecularMethod(new SpecularMethod.Phong());
 ```
 
 ## Mixing two diffuse textures
+
+![Mixing two textures](http://www.rozengain.com/files/RajawaliWiki/as_materials_007.jpg)
+
+Mixing two textures, 50% influence each.
+
 ```java
 Material material = new Material();
 Texture texture1 = new Texture("earth", R.drawable.earth_diffuse);
 // -- Use 50% of this texure
 texture1.setInfluence(.5f);
 material.addTexture(texture1);
-Texture texture2 = new Texture("clouds", R.drawable.earth_clouds);
+Texture texture2 = new Texture("manila", R.drawable.manila_sphere_map);
 // -- Use 50% of this texture
 texture2.setInfluence(.5f);
 material.addTexture(texture2);
 ```
 
 ## Using a normal map
+
+![Using a normal map](http://www.rozengain.com/files/RajawaliWiki/as_materials_008.jpg)
+
+A diffuse texture, a normal map texture, Lambertian diffuse method and Phong specular highlights.
+
 ```java
 Material material = new Material();
 material.addTexture(new Texture("earth", R.drawable.earth_diffuse));
