@@ -16,7 +16,7 @@ material.setColor(0xff009900);
 
 ## Creating a color material with diffuse lighting
 
-![Unlit Material](http://www.rozengain.com/files/RajawaliWiki/as_materials_002.jpg)
+![Material with diffuse lighting](http://www.rozengain.com/files/RajawaliWiki/as_materials_002.jpg)
 
 Using a light, a color and the Lambertian diffuse model.
 
@@ -29,7 +29,7 @@ material.setDiffuseMethod(new DiffuseMethod.Lambert());
 
 ## Creating a color material with diffuse lighting and specular highlights
 
-![Unlit Material](http://www.rozengain.com/files/RajawaliWiki/as_materials_003.jpg)
+![Material with diffuse lighting and specular highlights](http://www.rozengain.com/files/RajawaliWiki/as_materials_003.jpg)
 
 Using a light source, a color, Lambertian diffuse model and Phong specular highlights.
 
@@ -42,6 +42,11 @@ material.setSpecularMethod(new SpecularMethod.Phong());
 ```
 
 ## Using a diffuse texture
+
+![Diffuse texture](http://www.rozengain.com/files/RajawaliWiki/as_materials_004.jpg)
+
+No lights, just a single diffuse texture.
+
 ```java
 Material material = new Material();
 // -- The first parameter is compulsory and needs to be unique and
@@ -50,19 +55,28 @@ material.addTexture(new Texture("earth", R.drawable.earth_diffuse));
 ```
 
 ## Mixing diffuse texture with color
+
+![Diffuse texture mixed with a color](http://www.rozengain.com/files/RajawaliWiki/as_materials_005.jpg)
+
+50% diffuse texture, 50% blue color
+
 ```java
 Material material = new Material();
-material.addTexture(new Texture("earth", R.drawable.earth_diffuse));
-material.setColor(Color.RED);
-// -- Use 50% red
-material.setColorInfluence(.5f);
-Texture texture = new Texture("earth", R.drawable.earth_diffuse);
+material.setColor(Color.BLUE);
+Texture texture = new Texture("earth", R.drawable.jettexture);
 // -- Use 50% of the texture
 texture.setInfluence(.5f);
+// -- Use 50% blue
+material.setColorInfluence(.5f);
 material.addTexture(texture);
 ```
 
 ## Using a diffuse texture with diffuse lighting and specular highlights
+
+![Texture with diffuse lighting and specular highlights](http://www.rozengain.com/files/RajawaliWiki/as_materials_006.jpg)
+
+Texture, Lambertian diffuse method, Phong specular highlights.
+
 ```java
 Material material = new Material();
 material.addTexture(new Texture("earth", R.drawable.earth_diffuse));
