@@ -2,11 +2,14 @@
 (Just dumping information here at the moment, this will be more coherent)
 
 ## Creating a color material without using lighting
+
+![Unlit Material](http://www.rozengain.com/files/RajawaliWiki/as_materials_001.jpg)
+
 ```java
 Material material = new Material();
-material.setColor(Color.RED);
+material.setColor(Color.GREEN);
 // or
-material.setColor(0xffff0000); 
+material.setColor(0xff00ff00); 
 ```
 
 ## Creating a color material with diffuse lighting
