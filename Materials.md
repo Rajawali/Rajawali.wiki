@@ -5,25 +5,37 @@
 
 ![Unlit Material](http://www.rozengain.com/files/RajawaliWiki/as_materials_001.jpg)
 
+No lights, no textures, just a color.
+
 ```java
 Material material = new Material();
 material.setColor(Color.GREEN);
 // or
-material.setColor(0xff00ff00); 
+material.setColor(0xff009900); 
 ```
 
 ## Creating a color material with diffuse lighting
+
+![Unlit Material](http://www.rozengain.com/files/RajawaliWiki/as_materials_002.jpg)
+
+Using a light, a color and the Lambertian diffuse model.
+
 ```java
 Material material = new Material();
-material.setColor(Color.RED);
+material.setColor(0xff009900);
 material.enableLighting(true);
 material.setDiffuseMethod(new DiffuseMethod.Lambert());
 ```
 
 ## Creating a color material with diffuse lighting and specular highlights
+
+![Unlit Material](http://www.rozengain.com/files/RajawaliWiki/as_materials_003.jpg)
+
+Using a light source, a color, Lambertian diffuse model and Phong specular highlights.
+
 ```java
 Material material = new Material();
-material.setColor(Color.RED);
+material.setColor(0xff009900);
 material.enableLighting(true);
 material.setDiffuseMethod(new DiffuseMethod.Lambert());
 material.setSpecularMethod(new SpecularMethod.Phong());
