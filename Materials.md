@@ -184,6 +184,9 @@ material.addTexture(texture);
 ```
 
 ## Environment Sphere Map Combined With Color and a Diffuse Texture
+
+![Sphere map with color & texture](http://www.rozengain.com/files/RajawaliWiki/as_materials_013.jpg)
+
 ```java
 Material material = new Material();
 material.setUseColor(Color.ORANGE);
@@ -192,6 +195,7 @@ material.setColorInfluence(.3f);
 
 SphereMapTexture sphereMapTexture = new SphereMapTexture("sphereMap", R.drawable.sphere_map);
 // -- use 30% of the environment sphere map
+sphereMapTexture.isEnvironmentTexture(true);
 sphereMapTexture.setInfluence(.3f);
 material.addTexture(sphereMapTexture);
 
@@ -202,6 +206,9 @@ material.addTexture(texture);
 ```
 
 ### Diffuse Texture & Specular Map
+
+![Diffuse Texture & Specular Map](http://www.rozengain.com/files/RajawaliWiki/as_materials_014.jpg)
+
 ```java
 Material material = new Material();
 // -- add a diffuse texture
