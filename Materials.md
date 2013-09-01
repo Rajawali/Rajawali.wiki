@@ -237,3 +237,5 @@ material.addTexture(texture);
 AlphaMapTexture alphaMap = new AlphaMapTexture("alphaMap", R.drawable.camden_town_alpha);
 material.addTexture(alphaMap);
 ```
+
+### Toon Material
