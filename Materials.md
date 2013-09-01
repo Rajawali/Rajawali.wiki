@@ -153,6 +153,11 @@ texture.setOffset(.5f, .3f);
 ```
 
 ## Environment Cube Map
+
+![Environment cube map](http://www.rozengain.com/files/RajawaliWiki/as_materials_011.jpg)
+
+This requires six textures. Use a sphere map if your resources are limited.
+
 ```java
 Material material = new Material();
 int[] cubemaps = new int[6];
@@ -163,13 +168,18 @@ cubemaps[3] = R.drawable.negy;
 cubemaps[4] = R.drawable.posz;
 cubemaps[5] = R.drawable.negz;
 CubeMapTexture texture = new CubeMapTexture("cubemaps", cubemaps);
+texture.isEnvironmentTexture(true);
 material.addTexture(texture);
 ```
 
 ## Environment Sphere Map
+
+![Environment sphere map](http://www.rozengain.com/files/RajawaliWiki/as_materials_012.jpg)
+
 ```java
 Material material = new Material();
 SphereMapTexture texture = new SphereMapTexture("sphereMap", R.drawable.sphere_map);
+texture.isEnvironmentTexture(true);
 material.addTexture(texture);
 ```
 
