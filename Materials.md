@@ -218,6 +218,9 @@ material.addTexture(new SpecularMapTexture("earthSpec", R.drawable.earth_specula
 ```
 
 ### Diffuse Texture, Specular Map & Normal Map
+
+![Diffuse Texture, Specular Map & Normal Map](http://www.rozengain.com/files/RajawaliWiki/as_materials_015.jpg)
+
 ```java
 Material material = new Material();
 // -- add a diffuse texture
@@ -229,6 +232,9 @@ material.addTexture(new NormalMapTexture("earthNorm", R.drawable.earth_normal));
 ```
 
 ### Diffuse Texture & Alpha Map
+
+![Diffuse Texture, Specular Map & Normal Map](http://www.rozengain.com/files/RajawaliWiki/as_materials_017.jpg)
+
 ```java
 Material material = new Material();
 Texture texture = new Texture("earth", R.drawable.earth_diffuse);
@@ -239,3 +245,12 @@ material.addTexture(alphaMap);
 ```
 
 ### Toon Material
+
+![Toon Material](http://www.rozengain.com/files/RajawaliWiki/as_materials_016.jpg)
+
+```java
+Material material = new Material();
+material.enableLighting(true);
+material.setDiffuseMethod(new DiffuseMethod.Toon());
+// or new DiffuseMethod.Toon(int color1, int color2, int color3, int color4);
+```
