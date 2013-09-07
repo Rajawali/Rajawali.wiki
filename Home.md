@@ -16,7 +16,7 @@ Join the community on G+ to stay up to date on recent releases and learn about i
 
 ## Anchor Steam (Development Version!) Tutorials
 1. [Materials](https://github.com/MasDennis/Rajawali/wiki/Materials)
-2. [AWD File Parsing] (https://github.com/MasDennis/Rajawali/wiki/Tutorial-2-AWD-File-Parsing)
+2. [AWD File Parsing] (https://github.com/MasDennis/Rajawali/wiki/Tutorial-:-AWD-File-Parsing)
 
 ## v0.9 Tutorials  
 1. [Basic Setup & a Sphere](https://github.com/MasDennis/Rajawali/wiki/Tutorial-01----Basic-Setup-&-a-Sphere)  
