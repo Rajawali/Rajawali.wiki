@@ -25,7 +25,7 @@ AWD parsing is identical to the use of other parsing formats in Rajawali. You on
 		R.raw.somemodel);
 	parser.parse();
 	BaseObject3D obj = parser.getParsedObject();
-	// Configure the obj as needed
+	// Configure the object as needed
 	addChild(obj);
 ```
 
@@ -35,7 +35,7 @@ AWD parsing is identical to the use of other parsing formats in Rajawali. You on
 		Environment.getExternalStorageDirectory(), "somemodel.awd"));
 	parser.parse();
 	BaseObject3D obj = parser.getParsedObject();
-	// Configure the obj as needed
+	// Configure the object as needed
 	addChild(obj);
 ```
 
