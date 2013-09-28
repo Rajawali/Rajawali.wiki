@@ -3,13 +3,18 @@ AWD parsing is an active development feature for the Rajawali engine to normaliz
 To test the latest AWD implementation, please use the following branch.
 https://github.com/MasDennis/Rajawali/tree/AWD-Continuation
 
+## Parser Status
+Currently the parser is functional for many common needs. It supports multiple objects and multiple simple materials (one per object, multiple per object may or may not work). The simple material support is diffuse only with or without texturing. Additional material support will come when the changes to the Anchor Steam materials is finalized. Animations are the last 'major' feature left to support. Support is coming just not quite yet. Right now the AWD parser is a 100% replacement for most mobile friendly OBJ models as well as several other basic model types. MD2 and MD5 models converted to AWD should also work depending on the material configuration.
+
+Along side animations, lighting and scene support are planned for support. Currently scenes are not yet finalized in the AWD standard and we will have to wait until that is in place before supporting it. Lighting will likely make it in to the engine at least partially before scenes and animations as basic lights should be simple to support.
+
 ## Convert Models to AWD Using Away Builder
 The Away3D team has built an excellent tool for converting many common formats to AWD format. Many of their are more robust than the ones provided in Rajawali allowing you an easy way to convert models to a Rajawali friendly format. You can download the latest [Away Builder source](https://github.com/awaytools/AwayBuilder) or get [Away Builder](http://away3d.com/awaybuilder/) in an installer form from their site.
 
 ## Exporting From Max
 Get the Max plugin here: [AWD Max Plugin](https://code.google.com/p/awd/downloads/list)
 
-After installing the max plugin, you can now export existing models as part of the normal export menu in File > Export. When exporting it is important that you do not select a compression option as such the type should be set to 'None'. A plethora of other options exist in the export which you will need to understand and choose based on your needs. Not all options will be supported, a comprehensive list will be made when appropriate.
+After installing the max plugin, you can now export existing models as part of the normal export menu in File > Export. When exporting be sure to set the compression type to 'NONE' as DEFLATE and LZMA are unsupported. Other options in the exporter may or may not affect the ability to parse a model. If you find specific configurations that fail, please let us know.
 
 ## Rendering The Model
 AWD parsing is identical to the use of other parsing formats in Rajawali. You only need to instantiate the parser with an instance of the renderer and provide the resource or file path to the model. As with other parsers, you then only need to call the parse method and be sure to handle exceptions.
