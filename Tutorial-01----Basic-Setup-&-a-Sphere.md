@@ -136,4 +136,4 @@ Go back to the `RajawaliTutorial1Renderer` class and override the `onDrawFrame()
 }
 ```
 That’s it. Very basic tutorial here.
-You can view the full source code [here] (https://github.com/MasDennis/RajawaliExamples/blob/master/src/com/monyetmabuk/rajawali/tutorials/RajawaliExampleRenderer.java).
+You can view the full source code [here] (https://github.com/MasDennis/RajawaliExamples/blob/master/src/com/monyetmabuk/rajawali/tutorials/RajawaliBasicExamplesRenderer.java).
