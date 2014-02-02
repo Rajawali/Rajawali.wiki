@@ -18,8 +18,8 @@ Join the community on G+ to stay up to date on recent releases and learn about i
 1. [Materials](https://github.com/MasDennis/Rajawali/wiki/Materials)
 2. [Animation Classes](https://github.com/MasDennis/Rajawali/wiki/Tutorial-13-Animation-Classes)
 3. [AWD File Parsing] (https://github.com/MasDennis/Rajawali/wiki/Tutorial-:-AWD-File-Parsing)
-4. [Using RajawaliScene] (https://github.com/MasDennis/Rajawali/wiki/Tutorial-31-Using-RajawaliScene)
-5. [Creating a Texture Atlas] (https://github.com/MasDennis/Rajawali/wiki/Tutorial-33-Texture-Atlas)
+4. [Using RajawaliScene] (https://github.com/MasDennis/Rajawali/wiki/Tutorial:-Using-RajawaliScene)
+5. [Creating a Texture Atlas] (https://github.com/MasDennis/Rajawali/wiki/Tutorial:-Texture-Atlas)
 
 ## v0.9 Tutorials  
 1. [Basic Setup & a Sphere](https://github.com/MasDennis/Rajawali/wiki/Tutorial-01----Basic-Setup-&-a-Sphere)  
