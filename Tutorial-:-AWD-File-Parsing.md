@@ -1,8 +1,5 @@
 AWD parsing is an active development feature for the Rajawali engine to normalize models and to permit use of more tools for export like 3DS Max. The Max exporter for Away 3D has a large community supporting it and the export options are extremely simple reducing the learning curve for artists and developers new to Rajawali. To learn more about the AWD format, please read the [latest AWD specification](https://github.com/awaytools/awd-sdk/tree/master/docs).
 
-To test the latest AWD implementation, please use the following branch.
-https://github.com/MasDennis/Rajawali/tree/AWD-Continuation
-
 ## Parser Status
 Currently the parser is functional for many common needs. It supports multiple objects and multiple simple materials (one per object, multiple per object may or may not work). The simple material support is diffuse only with or without texturing. Additional material support will come when the changes to the Anchor Steam materials is finalized. Animations are the last 'major' feature left to support. Support is coming just not quite yet. Right now the AWD parser is a 100% replacement for most mobile friendly OBJ models as well as several other basic model types. MD2 and MD5 models converted to AWD should also work depending on the material configuration.
 
