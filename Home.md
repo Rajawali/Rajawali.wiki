@@ -17,6 +17,8 @@ Join the community on G+ to stay up to date on recent releases and learn about i
 ## Anchor Steam (Development Version!) Tutorials
 1. [Materials](https://github.com/MasDennis/Rajawali/wiki/Materials)
 2. [AWD File Parsing] (https://github.com/MasDennis/Rajawali/wiki/Tutorial-:-AWD-File-Parsing)
+3. [Using RajawaliScene] (https://github.com/MasDennis/Rajawali/wiki/Tutorial-31-Using-RajawaliScene)
+4. [Creating a Texture Atlas] (https://github.com/MasDennis/Rajawali/wiki/Tutorial-33-Texture-Atlas)
 
 ## v0.9 Tutorials  
 1. [Basic Setup & a Sphere](https://github.com/MasDennis/Rajawali/wiki/Tutorial-01----Basic-Setup-&-a-Sphere)  
@@ -49,6 +51,4 @@ Join the community on G+ to stay up to date on recent releases and learn about i
 28. [Transparent Textures](https://github.com/MasDennis/Rajawali/wiki/Tutorial-28-Transparent-Textures)
 29. [Skeletal Animation](https://github.com/MasDennis/Rajawali/wiki/Tutorial-29-Skeletal-Animation)
 30. [Creating a Day Dream](https://github.com/MasDennis/Rajawali/wiki/Tutorial-30-Creating-a-Day-Dream)
-31. [Using RajawaliScene] (https://github.com/MasDennis/Rajawali/wiki/Tutorial-31-Using-RajawaliScene)
-32. [Using Canvas for Textures] (https://github.com/MasDennis/Rajawali/wiki/Tutorial-32-Using-Canvas-for-Textures)
-33. [Creating a Texture Atlas] (https://github.com/MasDennis/Rajawali/wiki/Tutorial-33-Texture-Atlas)
+31. [Using Canvas for Textures] (https://github.com/MasDennis/Rajawali/wiki/Tutorial-32-Using-Canvas-for-Textures)
