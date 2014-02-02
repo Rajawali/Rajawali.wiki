@@ -16,9 +16,10 @@ Join the community on G+ to stay up to date on recent releases and learn about i
 
 ## Anchor Steam (Development Version!) Tutorials
 1. [Materials](https://github.com/MasDennis/Rajawali/wiki/Materials)
-2. [AWD File Parsing] (https://github.com/MasDennis/Rajawali/wiki/Tutorial-:-AWD-File-Parsing)
-3. [Using RajawaliScene] (https://github.com/MasDennis/Rajawali/wiki/Tutorial-31-Using-RajawaliScene)
-4. [Creating a Texture Atlas] (https://github.com/MasDennis/Rajawali/wiki/Tutorial-33-Texture-Atlas)
+2. [Animation Classes](https://github.com/MasDennis/Rajawali/wiki/Tutorial-13-Animation-Classes)
+3. [AWD File Parsing] (https://github.com/MasDennis/Rajawali/wiki/Tutorial-:-AWD-File-Parsing)
+4. [Using RajawaliScene] (https://github.com/MasDennis/Rajawali/wiki/Tutorial-31-Using-RajawaliScene)
+5. [Creating a Texture Atlas] (https://github.com/MasDennis/Rajawali/wiki/Tutorial-33-Texture-Atlas)
 
 ## v0.9 Tutorials  
 1. [Basic Setup & a Sphere](https://github.com/MasDennis/Rajawali/wiki/Tutorial-01----Basic-Setup-&-a-Sphere)  
@@ -33,7 +34,7 @@ Join the community on G+ to stay up to date on recent releases and learn about i
 10. [2D Renderer](https://github.com/MasDennis/Rajawali/wiki/Tutorial-10-2D-Renderer)  
 11. [Particles](https://github.com/MasDennis/Rajawali/wiki/Tutorial-11-Particles)  
 12. [Object Picking](https://github.com/MasDennis/Rajawali/wiki/Tutorial-12-Object-Picking)  
-13. [Animation Classes](https://github.com/MasDennis/Rajawali/wiki/Tutorial-13-Animation-Classes)  
+13. [Animation Classes]( https://github.com/MasDennis/Rajawali/wiki/Tutorial:-v0.9-Animations) 
 14. [Bump Normal Mapping](https://github.com/MasDennis/Rajawali/wiki/Tutorial-14-Bump-Normal-Mapping)  
 15. [MD2 Animation](https://github.com/MasDennis/Rajawali/wiki/Tutorial-15-MD2-Animation)  
 16. [Collision Detection](https://github.com/MasDennis/Rajawali/wiki/Tutorial-16-Collision-Detection)  
