@@ -1,4 +1,4 @@
-Clone, or download a copy of the Rajawali source code
+Clone, or download a copy of the Rajawali source code. Make sure you're using `v0.9`. If you cloned, you can do this with `$ git checkout v0.9`.
 
 Import the Rajawali project into Eclipse (Go to [this page](https://github.com/MasDennis/Rajawali/wiki/Importing-Rajawali-and-RajawaliExamples) for a comprehensive guide about how to set up Rajawali..)
 
@@ -90,24 +90,20 @@ Create a new folder under /res/ called drawable-nodpi and place your texture the
 (You can copy/paste the “earthtruecolor_nasa_big.jpg” from the same folder in the RajawaliExamples project if you have it installed.)
 
 Next we are going to create a simple sphere and a texture.
-First add a class variable called `mSphere` of type Sphere and add this code to the `initScene()` method:
+First add a class variable called `mSphere` of type BaseObject3D and add this code to the `initScene()` method:
 ``` java
-try {
-	DiffuseMaterial material = new DiffuseMaterial();
-	material.addTexture(new Texture(R.drawable.earthtruecolor_nasa_big));
-	mSphere = new Sphere(1, 24, 24);
-	mSphere.setMaterial(material);
-	mSphere.addLight(mLight);
-	addChild(mSphere); //Queue an addition task for mSphere
-} catch (TextureException e) {
-	e.printStackTrace();
-}
+DiffuseMaterial material = new DiffuseMaterial();
+material.addTexture(new TextureInfo(R.drawable.earthtruecolor_nasa_big));
+mSphere = new Sphere(1, 24, 24);
+mSphere.setMaterial(material);
+mSphere.addLight(mLight);
+addChild(mSphere); //Queue an addition task for mSphere
 ```
 (Change earthtruecolor_nasa_big to whatever texture you used, if you did not copy the example on as suggested.)
 
 Also set the position of the camera:
 ``` java
-getCurrentCamera().setZ(4.2f);
+mCamera.setZ(4.2f);
 ```
 The last thing to do is create an instance of this renderer in our main activity. Open the `RajawaliTutorial1Activity` class and add the `mRenderer` class variable:
 ``` java
@@ -136,4 +132,4 @@ Go back to the `RajawaliTutorial1Renderer` class and override the `onDrawFrame()
 }
 ```
 That’s it. Very basic tutorial here.
-You can view the full source code [here] (https://github.com/MasDennis/RajawaliExamples/blob/master/src/com/monyetmabuk/rajawali/tutorials/RajawaliBasicExamplesRenderer.java).
+You can view the full source code [here] (https://github.com/MasDennis/RajawaliExamples/blob/v0.9/src/com/monyetmabuk/rajawali/tutorials/RajawaliBasicExampleRenderer.java).
