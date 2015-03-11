@@ -22,6 +22,7 @@ Join the community on G+ to stay up to date on recent releases and learn about i
 5. [Creating a Texture Atlas] (https://github.com/MasDennis/Rajawali/wiki/Tutorial:-Texture-Atlas)
 6. [Creating a Day Dream](https://github.com/MasDennis/Rajawali/wiki/Tutorial-30-Creating-a-Day-Dream)
 7. [Using Canvas for Textures] (https://github.com/MasDennis/Rajawali/wiki/Tutorial-32-Using-Canvas-for-Textures)
+8. [Scene Frame Callbacks] (https://github.com/MasDennis/Rajawali/wiki/Scene-Frame-Callbacks)
 
 ## v0.9 Tutorials  
 1. [Basic Setup & a Sphere](https://github.com/MasDennis/Rajawali/wiki/Tutorial-01----Basic-Setup-&-a-Sphere)  
