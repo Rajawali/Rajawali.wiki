@@ -20,6 +20,8 @@ Join the community on G+ to stay up to date on recent releases and learn about i
 3. [AWD File Parsing] (https://github.com/MasDennis/Rajawali/wiki/Tutorial:-AWD-File-Parsing)
 4. [Using RajawaliScene] (https://github.com/MasDennis/Rajawali/wiki/Tutorial:-Using-RajawaliScene)
 5. [Creating a Texture Atlas] (https://github.com/MasDennis/Rajawali/wiki/Tutorial:-Texture-Atlas)
+6. [Creating a Day Dream](https://github.com/MasDennis/Rajawali/wiki/Tutorial-30-Creating-a-Day-Dream)
+7. [Using Canvas for Textures] (https://github.com/MasDennis/Rajawali/wiki/Tutorial-32-Using-Canvas-for-Textures)
 
 ## v0.9 Tutorials  
 1. [Basic Setup & a Sphere](https://github.com/MasDennis/Rajawali/wiki/Tutorial-01----Basic-Setup-&-a-Sphere)  
@@ -51,5 +53,3 @@ Join the community on G+ to stay up to date on recent releases and learn about i
 27. [Texture Compression](https://github.com/MasDennis/Rajawali/wiki/Tutorial-27-Texture-Compression)
 28. [Transparent Textures](https://github.com/MasDennis/Rajawali/wiki/Tutorial-28-Transparent-Textures)
 29. [Skeletal Animation](https://github.com/MasDennis/Rajawali/wiki/Tutorial-29-Skeletal-Animation)
-30. [Creating a Day Dream](https://github.com/MasDennis/Rajawali/wiki/Tutorial-30-Creating-a-Day-Dream)
-31. [Using Canvas for Textures] (https://github.com/MasDennis/Rajawali/wiki/Tutorial-32-Using-Canvas-for-Textures)
