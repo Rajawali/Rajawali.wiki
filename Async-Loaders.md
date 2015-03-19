@@ -15,7 +15,7 @@ public ALoader loadModel(Class<? extends ALoader> loaderClass, IAsyncLoaderCallb
 
 You may use any of these methods to request the automatic, asynchronous loading. The first will simply take a loader that you have configured. The other two will take the class of the loader and configure it for you. `resID` is the resource id of the file to load and `tag` is an identifier for this loader. By default `tag` is identical to the `resID` and in most (if not all) cases, this should be sufficient. The final parameter,`callback` is an implementation of the new interface `IAsyncLoaderCallback`. You must provide an implementation of this which will deal with the success or failure of loading, notified via `IAsyncLoaderCallback.onModelLoadComplete(ALoader loader)` and `IAsyncLoaderCallback.onModelLoadFailed(ALoader loader)`.
 
-For an example implementation, see the [Async Model Load Example](https://github.com/Rajawali/RajawaliExamples/blob/master/examples/src/main/java/com/monyetmabuk/rajawali/tutorials/examples/parsers/AsyncLoadModelFragment.java) in the RajawaliExamples app. A snippet is provided below:
+For an example implementation, see the [Async Model Load Example](https://github.com/Rajawali/RajawaliExamples/blob/master/examples/src/main/java/com/monyetmabuk/rajawali/tutorials/examples/loaders/AsyncLoadModelFragment.java) in the RajawaliExamples app. A snippet is provided below:
 
 ```java
 private final class LoadModelRenderer extends AExampleRenderer implements IAsyncLoaderCallback {
