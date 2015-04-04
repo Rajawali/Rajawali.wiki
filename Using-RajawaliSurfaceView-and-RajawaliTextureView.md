@@ -78,5 +78,5 @@ Once you have your view created, either from XML inflation or Java, the only oth
 
 ```java
 MyRenderer renderer = new MyRenderer(this);
-surface.setSurfaceRenderer(mRenderer);
+surface.setSurfaceRenderer(renderer);
 ```
