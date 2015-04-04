@@ -65,15 +65,18 @@ Once your Activity/Fragment loads, you would simply find this view by its ID.
 If you choose to create your rendering surface in Java, you create them just as you would any other Android view. The `RajawaliSurfaceView` represented in XML can be created in a Fragment's `onCreateView` method as follows:
 
 ```java
-final RajawaliSurfaceView mSurface = new RajawaliSurfaceView(getActivity());
-mSurface.setFrameRate(60.0);
-mSurface.setRenderMode(IRajawaliSurface.RENDER_WHEN_DIRTY);
+final RajawaliSurfaceView surface = new RajawaliSurfaceView(this);
+surface.setFrameRate(60.0);
+surface.setRenderMode(IRajawaliSurface.RENDERMODE_WHEN_DIRTY);
+
 // Add mSurface to your root view
+addContentView(surface, new ActionBar.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT));
 ```
 
 ## Setting the renderer
 Once you have your view created, either from XML inflation or Java, the only other step is to provide it with a `IRajawaliSurfaceRenderer` instance. Typically this will be a class you wrote extending `RajawaliRenderer`, though as long as you implement `IRajawaliSurfaceRenderer`, it could be anything. Using the notation above for your surface (`mSurface`) and assuming the `IRajawaliSurfaceRenderer` instance is `mRenderer`, the final step is:
 
 ```java
-mSurface.setSurfaceRenderer(mRenderer);
+MyRenderer renderer = new MyRenderer(this);
+surface.setSurfaceRenderer(mRenderer);
 ```
