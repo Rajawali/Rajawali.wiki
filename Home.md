@@ -1,7 +1,9 @@
 Welcome to the Rajawali wiki!!
 
 ## Getting Started
-For first time users please see the [installation guide](https://github.com/MasDennis/Rajawali/wiki/Importing-Rajawali-and-RajawaliExamples)
+For first time users please see the this tutorial provided by one of our users, Clinton Medbery. [Basic Setup & Sphere (Maven)](http://www.clintonmedbery.com/?p=59)
+
+~~[installation guide](https://github.com/MasDennis/Rajawali/wiki/Importing-Rajawali-and-RajawaliExamples)~~
 
 ## Examples
 For samples of how to implement features of Rajawali, please see the [Examples](https://github.com/MasDennis/RajawaliExamples).
