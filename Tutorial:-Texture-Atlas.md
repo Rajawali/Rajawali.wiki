@@ -1,10 +1,12 @@
-<h3>Overview</h3>
+# Using a Texture Atlas
+
+## Overview
 The new class `TextureAtlas` is a collection of bitmaps, texture names, and texture coordinates.
 
 `TexturePacker` is a utility to pack a group of textures into atlas "pages". Additional pages are created when the current page has no more space. The packing technique uses a "minimal heuristic" approach since research shows a small improvement in packing efficiency when additional heuristics are employed.
 
 
-<h3>Packing</h3>
+## Packing
 
 To pack textures you have a couple of options:
 
@@ -31,7 +33,7 @@ The parameters are: `int atlasWidth`, `int altasHeight`, `int padding`, `boolean
 
 Compression is not currently supported, so the flag is for future expansion.
 
-<h3>Retrieval</h3>
+## Retrieval
 Once packed you will need to be able to retrieve textures for use on your objects. To most simply achieve this the retrieval functionality is integrated into `BaseObject3D`. This allows the developer to retrieve the target texture in one step.
 
 `BaseObject3D.setAtlasTile("myTexture", mAtlas);`
