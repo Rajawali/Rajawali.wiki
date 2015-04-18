@@ -1,10 +1,12 @@
-# About
+# Scene Frame Callbacks
+
+## About
 Scene frame callbacks were added to provide a easy way for user code to tie into the render cycle while receiving timing information about the scene. These callbacks receive the typical frame delta time (measured in seconds), used by the animation system, as well as an additional parameter - the rendering elapsed time (measured in nanoseconds). 
 
-# Reasoning
+## Reasoning
 Complex animations which depend on either total elapsed time (not animation elapsed time) or the position of other objects in the scene, are not easily handled by the current animation system. This is ok, as that system was not intended for such complex tasks. Additionally, other tasks such as physics simulation, or game AI, will need to be updated each frame, and depend on more than the time passed since the last frame. Rather than having an assortment of classes tracking elapsed time, the `RajawaliRenderer` was tasked with tracking the elapsed time, allowing it to be passed to any number of potential callbacks.
 
-# Implementation
+## Implementation
 The scene frame callbacks are a simple implementation. The abstract class `rajawali.scene.ASceneFrameCallback` has added. User code simply needs to extend this class, implementing the following two methods:
 
 ```java
@@ -41,6 +43,6 @@ public boolean clearFrameCallbacks();
 
 The function of each one should be obvious, and they are documented accordingly. One key point to keep in mind however - `clearFrameCallbacks()` removes all pre- *AND* post- callbacks. There is currently no way to remove only a pre- callback or only a post- callback. There are a few reasons for this, the biggest being that it would be cumbersome to handle the case of some dual callbacks combined with single callback implementations.
 
-# Example
+## Example
 
-See the "Frame Callbacks" example under "Scenes" in the RajawaliExamples repo for a sample implementation.
+See the "Frame Callbacks" example under "Scenes" in the [RajawaliExamples](https://github.com/Rajawali/RajawaliExamples/blob/master/examples/src/main/java/com/monyetmabuk/rajawali/tutorials/examples/scene/SceneFrameCallbackFragment.java) repo for a sample implementation.
