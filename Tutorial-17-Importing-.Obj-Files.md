@@ -32,4 +32,4 @@ BaseObject3D mObject = objParser.getParsedObject();
 mObject.setLight(mLight);
 addChild(mObject);
 ```
-Or check the source file [here](https://github.com/MasDennis/RajawaliExamples/blob/master/src/com/monyetmabuk/rajawali/tutorials/RajawaliLoadModelRenderer.java).
+Or check the source file [here](https://github.com/Rajawali/RajawaliExamples/blob/v0.9/src/com/monyetmabuk/rajawali/tutorials/RajawaliLoadModelRenderer.java).
