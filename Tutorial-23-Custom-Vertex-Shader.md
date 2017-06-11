@@ -1,13 +1,13 @@
 In this tutorial we’ll take a look at how you can create a custom vertex shader. GLSL shaders are a very powerful feature of OpenGL ES 2.0. In tutorial 7 we created a custom fragment shader. This time we’ll manipulate a sphere’s vertex positions using a vertex shader.
 
-First we’ll create a regular sphere and then we’ll attach a custom material to it. To keep things simple we’ll extend the SimpleMaterial class and use its fragment shader. Like so:
+First we’ll create a regular sphere and then we’ll attach a custom material to it. To keep things simple we’ll extend the Material class and use its fragment shader. Like so:
 ```
-public class CustomVertexShaderMaterial extends SimpleMaterial {
+public class CustomVertexShaderMaterial extends Material {
 	...
-	// -- we'll pass our custom vertex shader and SimpleMaterials'
+	// -- we'll pass our custom vertex shader and Materials'
 	//     fragment shader into the superclass constructor.
 	public CustomVertexShaderMaterial() {
-		super(mVShader, SimpleMaterial.mFShader);
+		super(mVShader, Material.mFShader);
 	}
 ```
 Because we want the vertices to be animated we’ll use a time parameter. In the shader this will be a uniform:

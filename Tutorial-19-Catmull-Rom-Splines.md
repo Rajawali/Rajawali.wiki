@@ -35,7 +35,7 @@ for (int i = 0; i < 100; i++) {
 	linePoints.add(path.calculatePoint(i / 100f));
 }
 Line3D line = new Line3D(linePoints, 1, 0xffffffff);
-SimpleMaterial material = new SimpleMaterial();
+Material material = new Material();
 material.setUseColor(true);
 line.setMaterial(material);
 addChild(line);

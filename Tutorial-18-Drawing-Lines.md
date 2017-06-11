@@ -10,7 +10,7 @@ points.add(new Number3D(2, 0, 6));
 This Stack can then be passed into the constructor of the Line3D class along with a thickness and a color:
 ```
 Line3D line = new Line3D(points, 1, 0xffffff00);
-SimpleMaterial material = new SimpleMaterial();
+Material material = new Material();
 material.setUseColor(true);
 whirl.setMaterial(material);
 addChild(whirl);
@@ -41,7 +41,7 @@ for(int i=0; i < numLineSegments; i++) {
 
 // -- create out bezier curve
 Line3D line = new Line3D(points, 1, 0x00ff00);
-SimpleMaterial material = new SimpleMaterial();
+Material material = new Material();
 material.setUseColor(true);
 line.setMaterial(material);
 addChild(line);

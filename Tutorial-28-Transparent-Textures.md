@@ -2,14 +2,14 @@ Transparent textures are very much supported by Rajawali but there are a few cav
 Merely assigning a .png texture to your object won't give you the desired result:
 ``` java
 Plane plane1 = new Plane();
-plane1.setMaterial(new SimpleMaterial());
+plane1.setMaterial(new Material());
 plane1.addTexture(mTextureManager.addTexture(
 		BitmapFactory.decodeResource(mContext.getResources(), R.drawable.newcastle)));
 plane1.setPosition(-.2f, -.3f, 2.5f);
 addChild(plane1);
 
 Plane plane2 = new Plane();
-plane2.setMaterial(new SimpleMaterial());
+plane2.setMaterial(new Material());
 plane2.addTexture(mTextureManager.addTexture(
 		BitmapFactory.decodeResource(mContext.getResources(), R.drawable.arrogant_bastard)));
 plane2.setPosition(.2f, .2f, 2);
@@ -20,7 +20,7 @@ addChild(plane2);
 There's an extra method you need to call to get the desired effect:  `setTransparent(true);`.
 ``` java
 Plane plane1 = new Plane();
-plane1.setMaterial(new SimpleMaterial());
+plane1.setMaterial(new Material());
 plane1.addTexture(mTextureManager.addTexture(
 		BitmapFactory.decodeResource(mContext.getResources(), R.drawable.newcastle)));
 plane1.setPosition(-.2f, -.3f, 2.5f);
@@ -28,7 +28,7 @@ plane1.setTransparent(true);
 addChild(plane1);
 
 Plane plane2 = new Plane();
-plane2.setMaterial(new SimpleMaterial());
+plane2.setMaterial(new Material());
 plane2.addTexture(mTextureManager.addTexture(
 		BitmapFactory.decodeResource(mContext.getResources(), R.drawable.arrogant_bastard)));
 plane2.setPosition(.2f, .2f, 2);
@@ -58,10 +58,10 @@ One possible solution is tedious and will affect performance. You can write your
 
 Fortunately there is a much simpler solution. It is called `Alpha Masking`. This fixes our problem by discarding pixels that fall below a certain threshold. This is done in the fragment shader. This way we don't have to mess with `glDepthMask()` and leave depth buffer writing enabled. There is one significant difference though. Alpha Masking results in a transparency value that is either 0 or 1 as opposed to regular transparency which can be any value from 0 to 1. Most of the time this isn't really noticeable and the advantages outweigh this issue.
 
-So let's give this a try. We can pass a new parameter to `SimpleMaterial`:
+So let's give this a try. We can pass a new parameter to `Material`:
 ``` java
 Plane plane1 = new Plane();
-plane1.setMaterial(new SimpleMaterial(AMaterial.ALPHA_MASKING)));
+plane1.setMaterial(new Material(AMaterial.ALPHA_MASKING)));
 plane1.addTexture(mTextureManager.addTexture(
 		BitmapFactory.decodeResource(mContext.getResources(), R.drawable.newcastle)));
 plane1.setPosition(-.2f, -.3f, 2.5f);
@@ -69,7 +69,7 @@ plane1.setTransparent(true);
 addChild(plane1);
 
 Plane plane2 = new Plane();
-plane2.setMaterial(new SimpleMaterial(AMaterial.ALPHA_MASKING)));
+plane2.setMaterial(new Material(AMaterial.ALPHA_MASKING)));
 plane2.addTexture(mTextureManager.addTexture(
 		BitmapFactory.decodeResource(mContext.getResources(), R.drawable.arrogant_bastard)));
 plane2.setPosition(.2f, .2f, 2);
@@ -81,14 +81,14 @@ addChild(plane2);
 So what's wrong with this picture? Exactly. The ordering is wrong again. This is because we left the `setTransparent()` method call in there. This disabled depth buffer writing. So lets remove these calls.
 ``` java
 Plane plane1 = new Plane();
-plane1.setMaterial(new SimpleMaterial(AMaterial.ALPHA_MASKING));
+plane1.setMaterial(new Material(AMaterial.ALPHA_MASKING));
 plane1.addTexture(mTextureManager.addTexture(
 		BitmapFactory.decodeResource(mContext.getResources(), R.drawable.newcastle)));
 plane1.setPosition(-.2f, -.3f, 2.5f);
 addChild(plane1);
 
 Plane plane2 = new Plane();
-plane2.setMaterial(new SimpleMaterial(AMaterial.ALPHA_MASKING));
+plane2.setMaterial(new Material(AMaterial.ALPHA_MASKING));
 plane2.addTexture(mTextureManager.addTexture(
 		BitmapFactory.decodeResource(mContext.getResources(), R.drawable.arrogant_bastard)));
 plane2.setPosition(.2f, .2f, 2);

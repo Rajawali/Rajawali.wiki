@@ -44,7 +44,7 @@ protected void initScene() {
 		
 	// -- create sky sphere
 	mSphere = new Sphere(400, 8, 8);
-	mSphere.setMaterial(new SimpleMaterial());
+	mSphere.setMaterial(new Material());
 		mSphere.addTexture(mTextureManager.addTexture(BitmapFactory.decodeResource(mContext.getResources(), R.drawable.skysphere)));
 	mSphere.setDoubleSided(true);
 	addChild(mSphere);

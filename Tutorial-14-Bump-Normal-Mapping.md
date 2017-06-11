@@ -25,7 +25,7 @@ As of pull request [#438](https://github.com/MasDennis/Rajawali/pull/438) you ca
 Map support by material:<br/>
 `PhongMaterial` - Bump/Norm, Spec, Alpha<br/>
 `GouraudMaterial` - Spec, Alpha<br/>
-`SimpleMaterial` - Alpha<br/>
+`Material` - Alpha<br/>
 
 Here is an example of how mapping is utilized:
 ```

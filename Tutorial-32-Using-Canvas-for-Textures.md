@@ -30,7 +30,7 @@ canvas.drawColor(Color.DKGRAY);
 canvas.drawLine(0, 0, canvas.getWidth(), canvas.getHeight(), mLinePaint);
 canvas.drawLine(canvas.getWidth(), 0, 0, canvas.getHeight(), mLinePaint);
 
-final SimpleMaterial simpleMaterial = new SimpleMaterial();
+final Material simpleMaterial = new Material();
 simpleMaterial.addTexture(mTextureManager.addTexture(generatedBitmap));
 
 final Plane largeCanvasPlane = new Plane(2, 2, 2, 2);

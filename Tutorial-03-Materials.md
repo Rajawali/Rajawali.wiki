@@ -1,14 +1,14 @@
 # SIMPLE MATERIAL
 A basic material is just a color or a texture without any lighting enabled. This renders a green cube:
 ```
-SimpleMaterial simple = new SimpleMaterial();
+Material simple = new Material();
 simple.setUseColor(true);
 mCube.setMaterial(simple);
 mCube.setColor(0xff009900);
 ```
 This renders a textured cube:
 ```
-SimpleMaterial simple = new SimpleMaterial();
+Material simple = new Material();
 mCube.setMaterial(simple);
 Bitmap texture = BitmapFactory.decodeResource(mContext.getResources(), R.drawable.mytexture);
 mCube.addTexture(mTextureManager.addTexture(texture));
@@ -45,7 +45,7 @@ As of pull request [#438](https://github.com/MasDennis/Rajawali/pull/438) you ca
 Map support by material:<br/>
 `PhongMaterial` - Bump/Norm, Spec, Alpha<br/>
 `GouraudMaterial` - Spec, Alpha<br/>
-`SimpleMaterial` - Alpha<br/>
+`Material` - Alpha<br/>
 
 Here is an example of how mapping is utilized:
 ```
