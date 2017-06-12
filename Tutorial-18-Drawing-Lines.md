@@ -17,50 +17,64 @@ addChild(whirl);
 ```
 It’s easy as that. Using line segments like this you can create nice looking shapes like this:
 
-![Lines](http://www.rozengain.com/files/rajawali/rajawali-lines.jpg)
+[[/images/line_segments.png|line segments]]
 
 It’s also relatively easy to draw bezier curves. You first need to create an instance of `BezierPath3D` and then pass in the points and control points:
+### Cubic Bezier Curve
 ```
-BezierPath3D bezierPath = new BezierPath3D();
-bezierPath.addPoint(new Number3D(0, -4, 0), new Number3D(-2, -4, .2f), new Number3D(4, 4, 4), new Number3D(-2, 4, 4.5f));
-bezierPath.addPoint(new Number3D(-2, 4, 4.5f), new Number3D(2, -2, -2), new Number3D(4, 4, 4), new Number3D(-2, 4, 4.5f));
+            ICurve3D curve = new CubicBezierCurve3D(new Vector3(-1, 0, 0),
+                    new Vector3(-1, 1.3f, 0), new Vector3(1, -1.9f, 0),
+                    new Vector3(1, 0, 0));
 ```
+### Linear Bezier Curve
+```
+
+            ICurve3D curve = new LinearBezierCurve3D(new Vector3(-1, 0, 0), new Vector3(
+                    1, 0, 0));
+```
+### Quadratic Bezier Curve
+```
+            ICurve3D curve = new QuadraticBezierCurve3D(new Vector3(-1, 0, 0),
+                    new Vector3(.3f, 1, 0), new Vector3(1, 0, 0));
+```
+
 Now we can interpolate through these points and create line segments. The more segments, the smoother the line.
 ```
-// -- again, create a Stack of Number3Ds
-Stack points = new Stack();
+        private void drawCurve(ICurve3D curve, int color, Vector3 position) {
+            Material lineMaterial = new Material();
 
-// -- the more segments, the smoother the line
-int numLineSegments = 100;
+            Stack<Vector3> points = new Stack<Vector3>();
+            for (int i = 0; i <= NUM_POINTS; i++) {
+                Vector3 point = new Vector3();
+                curve.calculatePoint(point, (float) i / (float) NUM_POINTS);
+                points.add(point);
+            }
 
-for(int i=0; i < numLineSegments; i++) {
-	// -- BezierPath3D's calculatePoint() method calculates and interpolated
-	//     Number3D. It accepts values between 0 and 1, hence i / numLineSegments
-	points.push(bezierPath.calculatePoint(i / (float)numLineSegments));
-}
-
-// -- create out bezier curve
-Line3D line = new Line3D(points, 1, 0x00ff00);
-Material material = new Material();
-material.setUseColor(true);
-line.setMaterial(material);
-addChild(line);
+            Line3D line = new Line3D(points, 1, color);
+            line.setMaterial(lineMaterial);
+            line.setPosition(position);
+            getCurrentScene().addChild(line);
+        }
 ```
 … and here’s the result of this:
 
-![Bezier Lines](http://www.rozengain.com/files/rajawali/rajawali-bezier-curve.jpg)
+[[/images/bezier_curves.png|bezier curves]]
 
 The shape in the first image can be seen in the examples app.
 
-Anti aliasing/multi sampling can be enabled in the Activity. Just set the `mMultisamplingEnabled` property to true in `onCreate()` just before `super.onCreate()` is called:
+Anti aliasing/multi sampling can be enabled in the Activity. Just call `surface.setAntiAliasingMode()` method with `ISurface.ANTI_ALIASING_CONFIG.MULTISAMPLING` just before `surface.setSurfaceRenderer()` is called:
 ```
-@Override
-public void onCreate(Bundle savedInstanceState) {
-	requestWindowFeature(Window.FEATURE_NO_TITLE);
-	getWindow().setFlags(WindowManager.LayoutParams.FLAG_FULLSCREEN,
-				WindowManager.LayoutParams.FLAG_FULLSCREEN);
-	mMultisamplingEnabled = true;
-	super.onCreate(savedInstanceState);
+    @Override
+    protected void onCreate(Bundle savedInstanceState) {
+        super.onCreate(savedInstanceState);
+        setContentView(R.layout.activity_rajawali);
+
+        surface = (SurfaceView) findViewById(R.id.glsl_content);
+        renderer = new WhirlRenderer(getApplicationContext());
+
+        surface.setFrameRate(30);
+        surface.setRenderMode(ISurface.RENDERMODE_WHEN_DIRTY);
+        surface.setAntiAliasingMode(ISurface.ANTI_ALIASING_CONFIG.MULTISAMPLING);
+        surface.setSurfaceRenderer(renderer);
 	...
 ```
-The source code can be found on [here](https://github.com/MasDennis/RajawaliExamples/blob/master/src/com/monyetmabuk/rajawali/tutorials/RajawaliLinesRenderer.java).
