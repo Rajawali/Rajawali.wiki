@@ -230,7 +230,7 @@ material.setColorInfluence(0);
 
 ### Diffuse Texture, Specular Map & Normal Map
 
-![Diffuse Texture, Specular Map & Normal Map](http://www.rozengain.com/files/RajawaliWiki/as_materials_015.jpg)
+[[/images/texture_specular_normal_map.png|Diffuse Texture, Specular Map & Normal Map]]
 
 ```java
 Material material = new Material();
@@ -244,7 +244,7 @@ material.addTexture(new NormalMapTexture("earthNorm", R.drawable.earth_normal));
 
 ### Diffuse Texture & Alpha Map
 
-![Diffuse Texture, Specular Map & Normal Map](http://www.rozengain.com/files/RajawaliWiki/as_materials_017.jpg)
+[[/images/texture_alpha_map.png|Diffuse Texture & Alpha Map]]
 
 ```java
 Material material = new Material();
