@@ -235,11 +235,12 @@ material.setColorInfluence(0);
 ```java
 Material material = new Material();
 // -- add a diffuse texture
-material.addTexture(new Texture("earthDiff", R.drawable.earth_diffuse));
+material.addTexture(new Texture("earthDiff", R.drawable.land_shallow_topo_2048));
 // -- add a specular map
-material.addTexture(new SpecularMapTexture("earthSpec", R.drawable.earth_specular));
+material.addTexture(new SpecularMapTexture("earthSpec", R.drawable.circuit_specular));
 // -- add a normal map
-material.addTexture(new NormalMapTexture("earthNorm", R.drawable.earth_normal));
+material.addTexture(new NormalMapTexture("earthNorm", R.drawable.pattern_normal_map));
+material.setColorInfluence(0);
 ```
 
 ### Diffuse Texture & Alpha Map
@@ -248,11 +249,12 @@ material.addTexture(new NormalMapTexture("earthNorm", R.drawable.earth_normal));
 
 ```java
 Material material = new Material();
-Texture texture = new Texture("earth", R.drawable.earth_diffuse);
+Texture texture = new Texture("earth", R.drawable.land_shallow_topo_2048);
 material.addTexture(texture);
 
-AlphaMapTexture alphaMap = new AlphaMapTexture("alphaMap", R.drawable.camden_town_alpha);
+AlphaMapTexture alphaMap = new AlphaMapTexture("alphaMap", R.drawable.grid);
 material.addTexture(alphaMap);
+material.setColorInfluence(0);
 ```
 
 ### Toon Material
