@@ -214,14 +214,18 @@ material.addTexture(texture);
 
 ### Diffuse Texture & Specular Map
 
-![Diffuse Texture & Specular Map](http://www.rozengain.com/files/RajawaliWiki/as_materials_014.jpg)
+[[/images/texture_specular_map.png|Diffuse Texture & Specular Map]]
 
 ```java
 Material material = new Material();
 // -- add a diffuse texture
-material.addTexture(new Texture("earth", R.drawable.earth_diffuse));
+material.addTexture(new Texture("earth", R.drawable.land_shallow_topo_2048));
 // -- add a specular map
-material.addTexture(new SpecularMapTexture("earthSpec", R.drawable.earth_specular));
+material.addTexture(new SpecularMapTexture("earthSpec", R.drawable.circuit_specular));
+material.enableLighting(true);
+material.setDiffuseMethod(new DiffuseMethod.Lambert());
+material.setSpecularMethod(new SpecularMethod.Phong(0xeeeeee, 200));
+material.setColorInfluence(0);
 ```
 
 ### Diffuse Texture, Specular Map & Normal Map
