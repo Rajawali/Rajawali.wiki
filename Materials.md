@@ -253,7 +253,7 @@ material.addTexture(alphaMap);
 
 ### Toon Material
 
-![Toon Material](http://www.rozengain.com/files/RajawaliWiki/as_materials_016.jpg)
+[[/images/toon_default.png|Toon Material]]
 
 ```java
 Material material = new Material();
