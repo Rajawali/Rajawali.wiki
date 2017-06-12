@@ -16,7 +16,7 @@ material.setColor(0xff009900);
 
 ## Creating a color material with diffuse lighting
 
-![Material with diffuse lighting](http://www.rozengain.com/files/RajawaliWiki/as_materials_002.jpg)
+[[/images/color_diffuse_lighting.png|Material with diffuse lighting]]
 
 Using a light, a color and the Lambertian diffuse model.
 
@@ -29,7 +29,7 @@ material.setDiffuseMethod(new DiffuseMethod.Lambert());
 
 ## Creating a color material with diffuse lighting and specular highlights
 
-![Material with diffuse lighting and specular highlights](http://www.rozengain.com/files/RajawaliWiki/as_materials_003.jpg)
+[[/images/color_diffuse_specular.png|Material with diffuse lighting and specular highlights]]
 
 Using a light source, a color, Lambertian diffuse model and Phong specular highlights.
 
@@ -43,7 +43,7 @@ material.setSpecularMethod(new SpecularMethod.Phong());
 
 ## Using a diffuse texture
 
-![Diffuse texture](http://www.rozengain.com/files/RajawaliWiki/as_materials_004.jpg)
+[[/images/texture_without_lighting.png|Diffuse texture]]
 
 No lights, just a single diffuse texture.
 
@@ -51,19 +51,20 @@ No lights, just a single diffuse texture.
 Material material = new Material();
 // -- The first parameter is compulsory and needs to be unique and
 //    has the same restrictions as any Java variable.
-material.addTexture(new Texture("earth", R.drawable.earth_diffuse));
+material.addTexture(new Texture("earth", R.drawable.land_shallow_topo_2048));
+material.setColorInfluence(0);
 ```
 
 ## Mixing diffuse texture with color
 
-![Diffuse texture mixed with a color](http://www.rozengain.com/files/RajawaliWiki/as_materials_005.jpg)
+[[/images/texture_color_mix.png|Diffuse texture mixed with a color]]
 
 50% diffuse texture, 50% blue color
 
 ```java
 Material material = new Material();
 material.setColor(Color.BLUE);
-Texture texture = new Texture("earth", R.drawable.jettexture);
+Texture texture = new Texture("earth", R.drawable.land_shallow_topo_2048);
 // -- Use 50% of the texture
 texture.setInfluence(.5f);
 // -- Use 50% blue
@@ -73,76 +74,80 @@ material.addTexture(texture);
 
 ## Using a diffuse texture with diffuse lighting and specular highlights
 
-![Texture with diffuse lighting and specular highlights](http://www.rozengain.com/files/RajawaliWiki/as_materials_006.jpg)
+[[/images/texture_diffuse_specular.png|Texture with diffuse lighting and specular highlights]](http://www.rozengain.com/files/RajawaliWiki/as_materials_006.jpg)
 
 Texture, Lambertian diffuse method, Phong specular highlights.
 
 ```java
 Material material = new Material();
-material.addTexture(new Texture("earth", R.drawable.earth_diffuse));
+material.addTexture(new Texture("earth", R.drawable.land_shallow_topo_2048));
 material.enableLighting(true);
 material.setDiffuseMethod(new DiffuseMethod.Lambert());
 material.setSpecularMethod(new SpecularMethod.Phong());
+material.setColorInfluence(0);
 ```
 
 ## Mixing two diffuse textures
 
-![Mixing two textures](http://www.rozengain.com/files/RajawaliWiki/as_materials_007.jpg)
+[[/images/two_texture_mix.png|Mixing two textures]]
 
 Mixing two textures, 50% influence each.
 
 ```java
 Material material = new Material();
-Texture texture1 = new Texture("earth", R.drawable.earth_diffuse);
+Texture texture1 = new Texture("earth", R.drawable.land_shallow_topo_2048);
 // -- Use 50% of this texure
 texture1.setInfluence(.5f);
 material.addTexture(texture1);
-Texture texture2 = new Texture("manila", R.drawable.manila_sphere_map);
+Texture texture2 = new Texture("manila", R.drawable.cloud_combined_2048);
 // -- Use 50% of this texture
 texture2.setInfluence(.5f);
 material.addTexture(texture2);
+material.setColorInfluence(0);
 ```
 
 ## Using a normal map
 
-![Using a normal map](http://www.rozengain.com/files/RajawaliWiki/as_materials_008.jpg)
+[[/images/texture_normal_map.png|Using a normal map]]
 
 A diffuse texture, a normal map texture, Lambertian diffuse method and Phong specular highlights.
 
 ```java
 Material material = new Material();
-material.addTexture(new Texture("earth", R.drawable.earth_diffuse));
-material.addTexture(new NormalMapTexture("earthNormal", R.drawable.earth_normal));
+material.addTexture(new Texture("earth", R.drawable.land_shallow_topo_2048));
+material.addTexture(new NormalMapTexture("earthNormal", R.drawable.pattern_normal_map));
 // -- Note that you can also set the normal map's strength through the setInfluence(float) setter
 material.enableLighting(true);
 material.setDiffuseMethod(new DiffuseMethod.Lambert());
 material.setSpecularMethod(new SpecularMethod.Phong(0xeeeeee, 200));
+material.setColorInfluence(0);
 ```
 
 ## Repeating textures
 
-![Texture repeating](http://www.rozengain.com/files/RajawaliWiki/as_materials_009.jpg)
+[[/images/texture_repeat.png|Texture repeating]]
 
 Repeating a texture 4 times in the U/X direction and 4 times in the V/Y direction.
 
 ```java
 Material material = new Material();
-Texture texture = new Texture("earth", R.drawable.de_leckere);
-texture.setWrapType(WrapType.REPEAT);
+Texture texture = new Texture("earth", R.drawable.land_shallow_topo_2048);
+texture.setWrapType(ATexture.WrapType.REPEAT);
 // -- Repeat 4 times in the U/X direction and 4 times in the V/Y direction
 texture.setRepeat(4, 4);
 material.addTexture(texture);
+material.setColorInfluence(0);
 ```
 
 ## Texture offset
 
-![Texture offset](http://www.rozengain.com/files/RajawaliWiki/as_materials_010.jpg)
+[[/images/texture_offset.png|Texture offset]]
 
 Set the texture offsets in the U/X directions and V/Y directions. These are normalized coordinates so they represent a 50% shift in the U/X direction and a 30% shift in the V/Y direction.
 
 ```java
 Material material = new Material();
-Texture texture = new Texture("earth", R.drawable.earth_diffuse);
+Texture texture = new Texture("earth", R.drawable.land_shallow_topo_2048);
 // -- This has to be set explicitly because of shader optimization considerations
 texture.enableOffset(true);
 // -- Set the offsets in the U/X directions and V/Y directions. These are normalized coordinates so
@@ -150,7 +155,9 @@ texture.enableOffset(true);
 texture.setOffset(.5f, .3f);
 // -- Note that the offset can be animated by changing the values on each frame in the onDrawFrame()
 //    method in your renderer class.
-```
+material.addTexture(texture);
+material.setColorInfluence(0);
+ ```
 
 ## Environment Cube Map
 
