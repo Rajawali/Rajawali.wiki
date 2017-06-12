@@ -3,7 +3,7 @@
 
 ## Creating a color material without using lighting
 
-![Unlit Material](http://www.rozengain.com/files/RajawaliWiki/as_materials_001.jpg)
+[[/images/color_without_lighting.png|color without lighting]]
 
 No lights, no textures, just a color.
 
