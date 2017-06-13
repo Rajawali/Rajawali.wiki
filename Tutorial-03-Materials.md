@@ -17,7 +17,7 @@ mCube.setMaterial(simple);
 Use this material to emulate diffusely reflecting surfaces. 
 See [this article](https://en.wikipedia.org/wiki/Lambertian_reflectance) on Wikipedia.
 ```
-DirectionalLight mLight = new DirectionalLight(3,3,3);
+DirectionalLight mLight = new DirectionalLight(-3,-6,-3);
 getCurrentScene().addLight(mLight);
 
 Material lambert = new Material();
@@ -31,7 +31,7 @@ mCube.setMaterial(lambert);
 # PHONG MATERIAL
 Use this material to get nice specular highlights. See [this article](http://en.wikipedia.org/wiki/Phong_shading) on Wikipedia.
 ```
-DirectionalLight mLight = new DirectionalLight(3,3,3);
+DirectionalLight mLight = new DirectionalLight(-3,-6,-3);
 getCurrentScene().addLight(mLight);
 
 Material phong = new Material();
@@ -76,11 +76,15 @@ See https://github.com/MasDennis/Rajawali/wiki/Tutorial-11-Particles
 See https://github.com/MasDennis/Rajawali/wiki/Tutorial-09-Creating-a-Custom-Material---GLSL-Shader
 
 # TOON/CEL MATERIAL
-For a nice cartoon-style effect. Read more about this in [this Wikipedia article](http://en.wikipedia.org/wiki/Cel-shaded_animation).
-
+Use this material to emulate a cartoon-style effect. Read more about this in [this Wikipedia article](http://en.wikipedia.org/wiki/Cel-shaded_animation).
 ```
-ToonMaterial toonMat = new ToonMaterial();
-toonMat.setToonColors(0xffffffff, 0xff000000, 0xff666666, 0xff000000);
-myObject.setMaterial(toonMat);
-myObject.addLight(mLight);
+DirectionalLight mLight = new DirectionalLight(-3,-6,-3);
+getCurrentScene().addLight(mLight);
+
+Material toon = new Material();
+toon.setDiffuseMethod(new DiffuseMethod.Toon());
+toon.enableLighting(true);
+toon.setColorInfluence(0);
+
+mCube.setMaterial(toon);
 ```
