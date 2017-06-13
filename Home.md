@@ -7,7 +7,7 @@ For first time users please see the this tutorial provided by one of our users, 
 ~~[installation guide](https://github.com/MasDennis/Rajawali/wiki/Importing-Rajawali-and-RajawaliExamples)~~
 
 ## Examples
-For samples of how to implement features of Rajawali, please see the [Examples](https://github.com/MasDennis/RajawaliExamples).
+For samples of how to implement features of Rajawali, please see the [Examples](https://github.com/Rajawali/Rajawali/tree/master/examples/src/main/java/org/rajawali3d/examples/examples).
 
 ## Apps In The Wild
 Or check out many of the [apps created using Rajawali](https://github.com/MasDennis/Rajawali/wiki/Made-With-Rajawali) so far
