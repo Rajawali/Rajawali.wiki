@@ -2,63 +2,65 @@
 A basic material is just a color or a texture without any lighting enabled. This renders a green cube:
 ```
 Material simple = new Material();
-simple.setUseColor(true);
+simple.setColor(Color.GREEN);
 mCube.setMaterial(simple);
-mCube.setColor(0xff009900);
 ```
 This renders a textured cube:
 ```
+Texture texture = new Texture("unique_identifier", R.drawable.mytexture);
 Material simple = new Material();
+simple.addTexture(texture);
 mCube.setMaterial(simple);
-Bitmap texture = BitmapFactory.decodeResource(mContext.getResources(), R.drawable.mytexture);
-mCube.addTexture(mTextureManager.addTexture(texture));
 ```
 
-# GOURAUD MATERIAL
-This material can be used in combination with a light. For more info check out [this Wikipedia article](http://en.wikipedia.org/wiki/Gouraud_shading).
+# LAMBERT MATERIAL
+Use this material to emulate diffusely reflecting surfaces. 
+See [this article](https://en.wikipedia.org/wiki/Lambertian_reflectance) on Wikipedia.
 ```
-mLight = new DirectionalLight();
-mLight.setPosition(0, 5, -3);
+DirectionalLight mLight = new DirectionalLight(3,3,3);
+getCurrentScene().addLight(mLight);
 
-GouraudMaterial gouraud = new GouraudMaterial();
-gouraud.setSpecularColor(0xffffff00); // yellow
-gouraud.setUseColor(true);
-mCube.setMaterial(gouraud);
-mCube.addLight(mLight);
+Material lambert = new Material();
+lambert.setColor(Color.YELLOW);
+lambert.setDiffuseMethod(new DiffuseMethod.Lambert());
+lambert.enableLighting(true)
+
+mCube.setMaterial(lambert);
 ```
 
 # PHONG MATERIAL
 Use this material to get nice specular highlights. See [this article](http://en.wikipedia.org/wiki/Phong_shading) on Wikipedia.
 ```
-PhongMaterial phong = new PhongMaterial();
-phong.setSpecularColor(0xffffffff); // white
-phong.setAmbientcolor(0xffffff00); // yellow
-phong.setShininess(0.5f);
-phong.setUseColor(true);
-mCube.setMaterial(phong);
-mCube.addLight(mLight);
+DirectionalLight mLight = new DirectionalLight(3,3,3);
+getCurrentScene().addLight(mLight);
+
+Material phong = new Material();
+phong.setColor(Color.YELLOW);
+phong.setSpecularMethod(new SpecularMethod.Phong());
+phong.enableLighting(true)
+
+mCube.setMaterial(lambert);
 ```
 
 # IMAGE MAPPING
-As of pull request [#438](https://github.com/MasDennis/Rajawali/pull/438) you can apply image maps directly to the stock materials to simplify alpha, specular, and normal mapping.
-
-Map support by material:<br/>
-`PhongMaterial` - Bump/Norm, Spec, Alpha<br/>
-`GouraudMaterial` - Spec, Alpha<br/>
-`Material` - Alpha<br/>
+Image maps can be applied to materials to simplify alpha, specular, and normal mapping.
 
 Here is an example of how mapping is utilized:
 ```
-PhongMaterial myMappedMaterial = new PhongMaterial();
-myMappedMaterial.addTexture(mTextureManager.addTexture(BitmapFactory.decodeResource(mContext.getResources(), R.drawable.diffuseTexture), TextureType.DIFFUSE));
-myMappedMaterial.addTexture(mTextureManager.addTexture(BitmapFactory.decodeResource(mContext.getResources(), R.drawable.alphaTexture), TextureType.ALPHA)); //Black and white alpha map where white is opaque
-myMappedMaterial.addTexture(mTextureManager.addTexture(BitmapFactory.decodeResource(mContext.getResources(), R.drawable.normalTexture), TextureType.BUMP)); //RGB normal map
+Texture texture = new Texture("drawableTexture", R.drawable.texture);
+NormalMapTexture normalMap = new NormalMapTexture("normalMap", R.drawable.normal);
+SpecularMapTexture specularMap = new SpecularMapTexture("specularMap", R.drawable.specular);
+AlphaMapTexture alphaMap = new AlphaMapTexture("alphaMap", R.drawable.alpha);
 
-BaseObject3D mObject = newBaseObject3D();
+Material myMappedMaterial = new Material();
+myMappedMaterial.addTexture(texture);
+myMappedMaterial.addTexture(normalMap); //RGB normal map
+myMappedMaterial.addTexture(specularMap); //Black and white alpha map where white is shiny
+myMappedMaterial.addTexture(alphaMap); //Black and white alpha map where white is opaque
+
+Object3D mObject = new Cube();
 mObject.setMaterial(myMappedMaterial);
-mObject.addLight(new PointLight());
-
-addChild(mObject);
+getCurrentScene().addChild(mObject);
 ```
 
 # ENVIRONMENT CUBE MAP MATERIAL
