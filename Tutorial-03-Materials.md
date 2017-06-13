@@ -64,60 +64,8 @@ getCurrentScene().addChild(mObject);
 ```
 
 # ENVIRONMENT CUBE MAP MATERIAL
-This is a reflective material. It requires 6 textures. Check [this Wikipedia article](http://en.wikipedia.org/wiki/Reflection_mapping) for more information.
-```
-Bitmap[] textures = new Bitmap[6];
+See https://github.com/Rajawali/Rajawali/wiki/Tutorial-05-Skybox
 
-String ns = "com.mynamespace.myapp:drawable/";
-String dns = "com.mynamespace.myapp";
-String prefix = "";
-
-textures[0] = BitmapFactory.decodeResource(mContext.getResources(), mContext.getResources().getIdentifier(ns + prefix + "_posx", null, dns));
-textures[1] = BitmapFactory.decodeResource(mContext.getResources(), mContext.getResources().getIdentifier(ns + prefix + "_negx", null, dns));
-textures[2] = BitmapFactory.decodeResource(mContext.getResources(), mContext.getResources().getIdentifier(ns + prefix + "_posy", null, dns));
-textures[3] = BitmapFactory.decodeResource(mContext.getResources(), mContext.getResources().getIdentifier(ns + prefix + "_negy", null, dns));
-textures[4] = BitmapFactory.decodeResource(mContext.getResources(), mContext.getResources().getIdentifier(ns + prefix + "_posz", null, dns));
-textures[5] = BitmapFactory.decodeResource(mContext.getResources(), mContext.getResources().getIdentifier(ns + prefix + "_negz", null, dns));
-
-TextureInfo tInfo = mTextureManager.addCubemapTextures(textures);
-
-CubeMapMaterial mat = new CubeMapMaterial();
-mat.addTexture(tInfo);
-mCube.setMaterial(mat);
-
-DirectionalLight light = new DirectionalLight();
-light.setPosition(3, 5, -3);
-mCube.addLight(mLight);
-```
-# ENVIRONMENT SPHERE MAP MATERIAL
-This one is more economic then the cube map material. It requires one reflection texture only.
-It can be combined with either a color:
-```
-SphereMapMaterial material = new SphereMapMaterial();
-material.setSphereMapStrength(2);
-material.setUseColor(true);
-
-Bitmap sphereMap = BitmapFactory.decodeResource(mContext.getResources(), R.drawable.my_sphere_map);
-
-myObject.setMaterial(material);
-myObject.setColor(0xFF999999);
-myObject.addLight(mLight);
-myObject.addTexture(mTextureManager.addTexture(sphereMap, TextureType.SPHERE_MAP));
-```
-… or it can be combined with a normal diffuse texture:
-```
-SphereMapMaterial material = new SphereMapMaterial();
-material.setSphereMapStrength(.4f);
-
-Bitmap sphereMap = BitmapFactory.decodeResource(mContext.getResources(), R.drawable.my_sphere_map);
-Bitmap texture = BitmapFactory.decodeResource(mContext.getResources(), R.drawable.my_texture);
-
-myObject.setMaterial(material);
-myObject.setColor(0xFF999999);
-myObject.addLight(mLight);
-myObject.addTexture(mTextureManager.addTexture(sphereMap, TextureType.SPHERE_MAP));
-myObject.addTexture(mTextureManager.addTexture(texture, TextureType.DIFFUSE));
-```
 # BUMP MAP/NORMAL MAP MATERIAL
 See https://github.com/MasDennis/Rajawali/wiki/Tutorial-14-Bump-Normal-Mapping
 
