@@ -18,6 +18,8 @@ package com.clintonmedbery.rajawalibasicproject;
 import android.view.MotionEvent;
 
 import org.rajawali3d.renderer.Renderer;
+import org.rajawali3d.view.SurfaceView;
+import org.rajawali3d.view.ISurface;
 
 public class BasicRenderer extends Renderer {
 
