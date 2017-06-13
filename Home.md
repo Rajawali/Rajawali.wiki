@@ -22,8 +22,10 @@ Or check out many of the [apps created using Rajawali](https://github.com/MasDen
 Join the community on G+ to stay up to date on recent releases and learn about important changes in the framework.
 
 [Google+ Rajawali 3D Framework](https://plus.google.com/u/0/communities/116529974266844528013)
+## Bombshell (Development Version) Tutorials
+coming soon...
 
-## Anchor Steam (Development Version!) Tutorials
+## Anchor Steam v1.0 Tutorials
 1. [Using IRajawaliSurface](https://github.com/Rajawali/Rajawali/wiki/Using-RajawaliSurfaceView-and-RajawaliTextureView)
 2. [Materials](https://github.com/Rajawali/Rajawali/wiki/Materials)
 3. [Animation Classes](https://github.com/Rajawali/Rajawali/wiki/Tutorial:-Animation-Classes)
