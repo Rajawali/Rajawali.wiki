@@ -1,4 +1,5 @@
-Welcome to the Rajawali wiki!!
+
+[[/images/RajawaliIconText.png|Welcome to the Rajawali wiki!!]]
 
 ## Getting Started
 For first time users please see the this tutorial provided by one of our users, Clinton Medbery. [Basic Setup & Sphere (Maven)](http://www.clintonmedbery.com/?p=59)
