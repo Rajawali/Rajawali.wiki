@@ -10,16 +10,16 @@ We are going to make a simple scene of the Earth rotating. First, we need to ext
 
 ![](http://i1.wp.com/www.clintonmedbery.com/wp-content/uploads/2015/04/Screen-Shot-2015-04-06-at-12.41.33-PM.png)
 
-First, after `public class Renderer` we add `extends RajawaliRenderer` to make our class a subclass of `RajawaliRenderer`. Android Studio is going to yell at you a bit to tell you that you also need to implement some methods that the interface demands. It also might yell at you a bit about importing `RajawaliRenderer`. If you don’t have auto importing turned on, then you will need to add the import statements. Let’s fix these issues.
+First, after `public class BasicRenderer` we add `extends Renderer` to make our class a subclass of `Renderer`. Android Studio is going to yell at you a bit to tell you that you also need to implement some methods that the interface demands. It also might yell at you a bit about importing `Renderer`. If you don’t have auto importing turned on, then you will need to add the import statements. Let’s fix these issues.
 
 ```java
 package com.clintonmedbery.rajawalibasicproject;
 
 import android.view.MotionEvent;
 
-import org.rajawali3d.renderer.RajawaliRenderer;
+import org.rajawali3d.renderer.Renderer;
 
-public class Renderer extends RajawaliRenderer {
+public class BasicRenderer extends Renderer {
 
     @Override
     public void initScene() {
@@ -79,7 +79,7 @@ This will be called when when Rajawali starts the renderer. We set `mDirectional
             material.addTexture(earthTexture);
 
         } catch (ATexture.TextureException error){
-            Log.d("DEBUG", "TEXTURE ERROR");
+                Log.d(getLocalClassName() + ".initScene", error.toString());
         }
 ```
 
@@ -122,9 +122,9 @@ protected void onCreate(Bundle savedInstanceState) {
     super.onCreate(savedInstanceState);
     setContentView(R.layout.activity_main);
 
-    final RajawaliSurfaceView surface = new RajawaliSurfaceView(this);
+    final SurfaceView surface = new SurfaceView(this);
     surface.setFrameRate(60.0);
-    surface.setRenderMode(IRajawaliSurface.RENDERMODE_WHEN_DIRTY);
+    surface.setRenderMode(ISurface.RENDERMODE_WHEN_DIRTY);
 
     // Add mSurface to your root view
     addContentView(surface, new ActionBar.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT));
@@ -134,7 +134,7 @@ protected void onCreate(Bundle savedInstanceState) {
 }
 ```
 
-The main thing to focus on here is the `RajawaliSurfaceView`. This class extends `GLSurfaceView` and let’s you add our `Renderer` to it, making it appear in our activity. We are able to set up some variables for our surface, and instantiate our `Renderer` scene and add it to the surface.
+The main thing to focus on here is the `SurfaceView`. This class extends `GLSurfaceView` and let’s you add our `Renderer` to it, making it appear in our activity. We are able to set up some variables for our surface, and instantiate our `Renderer` scene and add it to the surface.
 
 That’s it! Let’s run the program and see what we get.
 
