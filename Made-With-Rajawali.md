@@ -40,7 +40,7 @@ Real applications made with Rajawali.
 [![Pyro Live Wallpaper](https://lh5.ggpht.com/GGDyjAs_m8vCbeqXDFTqXDCSR95HcNTFbXiWaaaak0ueVNXkVf_fi-eYbqcdqwdfT6s=w300-rw)](https://play.google.com/store/apps/details?id=com.pyroliveFREE)
 
 ### Island Nights
-[![Island Nights](https://lh6.ggpht.com/HTIU2vgr3jDeyyjEqSNvDNNesvIdAQABsEQtH_JxOtUskbie1gtOEmwBdLD0OjrgDQ=w705)] (https://play.google.com/store/apps/details?id=com.evvid.wallpapers.islandnights)
+[![Island Nights](https://lh6.ggpht.com/HTIU2vgr3jDeyyjEqSNvDNNesvIdAQABsEQtH_JxOtUskbie1gtOEmwBdLD0OjrgDQ=w705)](https://play.google.com/store/apps/details?id=com.evvid.wallpapers.islandnights)
 
 ### 3D Ferrari Live Wallpaper
 [![3D Ferrari Live Wallpaper](https://lh6.ggpht.com/VHal73rrxA7ocYvZKhOo8nKBBPszLbOEHYNMpck3b4YASIZaDOYGiJzE0qapqCcuRw)](https://play.google.com/store/apps/details?id=com.monkeylab.ferrarilwpfree)
