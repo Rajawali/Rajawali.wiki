@@ -9,8 +9,7 @@ Real applications made with Rajawali.
 [![Beach In Bali 3D](https://lh3.googleusercontent.com/p4fq0I219eCeA4CLVfN_VQOZFr2JnsyvDc4LhtQ6QWAskhWMiwP98IhvG84Si_uyxxw=w300-rw)](https://play.google.com/store/apps/details?id=looksapp.classes)
 
 ### Blinds Live Wallpaper
-[![Blinds Live Wallpaper] (https://lh5.ggpht.com/7qd4bD-K3yOxwmIS65EJPC0NinGL1LQAAKkfW5NLwt85Td6V6tmZvmObRPdw5256yd4=w705)]
-(https://play.google.com/store/apps/details?id=com.ToxicBakery.lwp.blinds)
+[![Blinds Live Wallpaper](https://lh5.ggpht.com/7qd4bD-K3yOxwmIS65EJPC0NinGL1LQAAKkfW5NLwt85Td6V6tmZvmObRPdw5256yd4=w705)](https://play.google.com/store/apps/details?id=com.ToxicBakery.lwp.blinds)
 
 ### Blue Marble HD
 [![Blue Marble HD Wallpaper](https://lh3.ggpht.com/il9oofGM5rzjqgOlIXuSo7Hssppe3zD9dl1SYQHvUatGyu7fAtRwpMbINHpET5aWHHUC=w705)](https://play.google.com/store/apps/details?id=com.acxentra.wallpaper.bluemarblehd)
