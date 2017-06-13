@@ -29,7 +29,7 @@ Join the community on G+ to stay up to date on recent releases and learn about i
 10. [Async Loaders] (https://github.com/Rajawali/Rajawali/wiki/Async-Loaders)
 
 ## v0.9 Tutorials  
-1. [Basic Setup & a Sphere](https://github.com/Rajawali/Rajawali/wiki/Tutorial-01----Basic-Setup-&-a-Sphere)  
+1. [Basic Scene - Eclipse](https://github.com/Rajawali/Rajawali/wiki/Tutorial-01-Basic-Scene-Eclipse)  
 2. [Creating a Live Wallpaper and Importing a Model](https://github.com/Rajawali/Rajawali/wiki/Tutorial-02-Creating-a-Live-Wallpaper-and-Importing-a-Model)  
 3. [Materials](https://github.com/Rajawali/Rajawali/wiki/Tutorial-03-Materials)  
 4. [Optimization](https://github.com/Rajawali/Rajawali/wiki/Tutorial-04-Optimization)  
