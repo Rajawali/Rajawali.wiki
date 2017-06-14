@@ -50,7 +50,7 @@ coming soon...
 10. [2D Renderer](https://github.com/Rajawali/Rajawali/wiki/Tutorial-10-2D-Renderer)  
 11. [Particles](https://github.com/Rajawali/Rajawali/wiki/Tutorial-11-Particles)  
 12. [Object Picking](https://github.com/Rajawali/Rajawali/wiki/Tutorial-12-Object-Picking)  
-13. [Animation Classes]( https://github.com/Rajawali/Rajawali/wiki/Tutorial:-v0.9-Animations) 
+13. [Animation Classes]( https://github.com/Rajawali/Rajawali/wiki/Tutorial-v0.9-Animations) 
 14. [Bump Normal Mapping](https://github.com/Rajawali/Rajawali/wiki/Tutorial-14-Bump-Normal-Mapping)  
 15. [MD2 Animation](https://github.com/Rajawali/Rajawali/wiki/Tutorial-15-MD2-Animation)  
 16. [Collision Detection](https://github.com/Rajawali/Rajawali/wiki/Tutorial-16-Collision-Detection)  
