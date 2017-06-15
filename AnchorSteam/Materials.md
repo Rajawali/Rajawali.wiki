@@ -180,8 +180,8 @@ material.addTexture(texture);
 ```
 
 ## Environment Sphere Map
-Maps a polar image to an object, as if the polar image was mapped to two hemispheres surrounding the object.
-Allows the object to appear to reflect a sphere of incident illumination.
+[Refection maps](https://en.wikipedia.org/wiki/Reflection_mapping) a polar image to an object, as if the polar image was mapped to two hemispheres surrounding the object.  
+[Sphere Mapping](https://en.wikipedia.org/wiki/Reflection_mapping#Sphere_mapping) enables objects to simulate reflecting a sphere of incident illumination.
 
 [[/images/env_sphere_map.png|Environment Sphere Map from Polar Image]]
 
