@@ -180,14 +180,17 @@ material.addTexture(texture);
 ```
 
 ## Environment Sphere Map
+Maps a polar image to an object, as if the polar image was mapped to two hemispheres surrounding the object.
+Allows the object to appear to reflect a sphere of incident illumination.
 
-![Environment sphere map](http://www.rozengain.com/files/RajawaliWiki/as_materials_012.jpg)
+[[/images/env_sphere_map.png|Environment Sphere Map from Polar Image]]
 
-```java
-Material material = new Material();
-SphereMapTexture texture = new SphereMapTexture("sphereMap", R.drawable.sphere_map);
+```
+SphereMapTexture texture = new SphereMapTexture("env", R.drawable.polar1);
 texture.isEnvironmentTexture(true);
+Material material = new Material();
 material.addTexture(texture);
+material.setColorInfluence(0);
 ```
 
 ## Environment Sphere Map Combined With Color and a Diffuse Texture
