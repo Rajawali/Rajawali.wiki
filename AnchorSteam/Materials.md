@@ -192,6 +192,8 @@ Material material = new Material();
 material.addTexture(texture);
 material.setColorInfluence(0);
 ```
+Reflection mapping on shapes other than a sphere:
+[[/images/reflection_mapped_shapes.png|Reflection mapping on shapes other than a Sphere]]
 
 ## Environment Sphere Map Combined With Color and a Diffuse Texture
 
