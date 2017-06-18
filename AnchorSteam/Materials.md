@@ -160,10 +160,13 @@ material.setColorInfluence(0);
  ```
 
 ## Environment Cube Map
+[Refection maps](https://en.wikipedia.org/wiki/Reflection_mapping) six face images onto an object, as if the textures were mapped to a cube faces surrounding the object.  
+[Cube Mapping](https://en.wikipedia.org/wiki/Reflection_mapping#Cube_mapping) enables objects to simulate reflecting incident illumination from the surrounding environment.
 
-![Environment cube map](http://www.rozengain.com/files/RajawaliWiki/as_materials_011.jpg)
+[[/images/envcubemap.png|Environment Sphere Map from 6 face images]]
 
 This requires six textures. Use a sphere map if your resources are limited.
+[[/images/cubemapfaces.png|Six textures for a cube map]]
 
 ```java
 Material material = new Material();
@@ -181,7 +184,7 @@ material.addTexture(texture);
 
 ## Environment Sphere Map
 [Refection maps](https://en.wikipedia.org/wiki/Reflection_mapping) a polar image to an object, as if the polar image was mapped to two hemispheres surrounding the object.  
-[Sphere Mapping](https://en.wikipedia.org/wiki/Reflection_mapping#Sphere_mapping) enables objects to simulate reflecting a sphere of incident illumination.
+[Sphere Mapping](https://en.wikipedia.org/wiki/Reflection_mapping#Sphere_mapping) enables objects to simulate reflecting incident illumination from the surrounding environment.
 
 [[/images/env_sphere_map.png|Environment Sphere Map from Polar Image]]
 
