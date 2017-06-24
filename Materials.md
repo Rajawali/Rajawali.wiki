@@ -186,7 +186,7 @@ material.addTexture(texture);
 [Refection maps](https://en.wikipedia.org/wiki/Reflection_mapping) a polar image to an object, as if the polar image was mapped to two hemispheres surrounding the object.  
 [Sphere Mapping](https://en.wikipedia.org/wiki/Reflection_mapping#Sphere_mapping) enables objects to simulate reflecting incident illumination from the surrounding environment.
 
-[[/images/env_sphere_map.png|Environment Sphere Map from Polar Image]]
+[[/images/env_sphere_map.png|Environment Cube Map Combined With Color and a Diffuse Texture]]
 
 ```
 SphereMapTexture texture = new SphereMapTexture("env", R.drawable.polar1);
@@ -200,8 +200,7 @@ Reflection mapping on shapes other than a sphere:
 
 ## Environment Cube Map Combined With Color and a Diffuse Texture
 
-[[/images/env_cubemap_with_color_diffuse_skybox.png|Environment Cube Map Combined With Color and a Diffuse Texture
-]]
+[[/images/env_cubemap_with_color_diffuse_skybox.png|Diffuse Texture & Specular Map]]
 
 ```
 int[] faces = {
