@@ -198,9 +198,10 @@ material.setColorInfluence(0);
 Reflection mapping on shapes other than a sphere:
 [[/images/reflection_mapped_shapes.png|Reflection mapping on shapes other than a Sphere]]
 
-## Environment Sphere Map Combined With Color and a Diffuse Texture
+## Environment Cube Map Combined With Color and a Diffuse Texture
 
-![Sphere map with color & texture](http://www.rozengain.com/files/RajawaliWiki/as_materials_013.jpg)
+[[/images/env_cubemap_with_color_diffuse_skybox.png|Environment Cube Map Combined With Color and a Diffuse Texture
+]]
 
 ```
 int[] faces = {
