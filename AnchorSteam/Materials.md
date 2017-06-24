@@ -202,21 +202,27 @@ Reflection mapping on shapes other than a sphere:
 
 ![Sphere map with color & texture](http://www.rozengain.com/files/RajawaliWiki/as_materials_013.jpg)
 
-```java
-Material material = new Material();
-material.setUseColor(Color.ORANGE);
-// -- use 30% plain orange color
-material.setColorInfluence(.3f);
+```
+int[] faces = {
+    R.drawable.sky_4,
+    R.drawable.sky_2,
+    R.drawable.sky_6,
+    R.drawable.sky_5,
+    R.drawable.sky_1,
+    R.drawable.sky_3
+};
+CubeMapTexture cubeMapTexture = new CubeMapTexture("env", faces);
+cubeMapTexture.setInfluence(.4f);
+cubeMapTexture.isEnvironmentTexture(true);
 
-SphereMapTexture sphereMapTexture = new SphereMapTexture("sphereMap", R.drawable.sphere_map);
-// -- use 30% of the environment sphere map
-sphereMapTexture.isEnvironmentTexture(true);
-sphereMapTexture.setInfluence(.3f);
-material.addTexture(sphereMapTexture);
-
-Texture texture = new Texture("myTexture", R.drawable.my_texture);
-// -- use 40% of the diffuse texture
+Texture texture = new Texture("gneiss", R.drawable.henderson_augen_gneiss);
 texture.setInfluence(.4f);
+
+Material material = new Material();
+// -- use 20% plain cyan color
+material.setColor(Color.MAGENTA);
+material.setColorInfluence(.2f);
+material.addTexture(cubeMapTexture);
 material.addTexture(texture);
 ```
 
