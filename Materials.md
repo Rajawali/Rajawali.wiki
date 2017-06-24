@@ -215,7 +215,7 @@ CubeMapTexture cubeMapTexture = new CubeMapTexture("env", faces);
 cubeMapTexture.setInfluence(.4f);
 cubeMapTexture.isEnvironmentTexture(true);
 
-Texture texture = new Texture("gneiss", R.drawable.henderson_augen_gneiss);
+Texture texture = new Texture("gneiss", R.drawable.gneiss);
 texture.setInfluence(.4f);
 
 Material material = new Material();
