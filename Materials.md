@@ -198,9 +198,10 @@ material.setColorInfluence(0);
 Reflection mapping on shapes other than a sphere:
 [[/images/reflection_mapped_shapes.png|Reflection mapping on shapes other than a Sphere]]
 
-## Environment Cube Map Combined With Color and a Diffuse Texture
+## Reflection simulation example rendered within a Skybox  
+Reflection simulated by an Environment Cube Map Combined With Color and a Diffuse Texture
 
-[[/images/env_cubemap_with_color_diffuse_skybox.png|Diffuse Texture & Specular Map]]
+[[/images/env_cubemap_with_color_diffuse_skybox.png|Reflection simulated by an Environment Cube Map Combined With Color and a Diffuse Texture]]
 
 ```
 int[] faces = {
