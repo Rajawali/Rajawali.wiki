@@ -27,7 +27,7 @@ coming soon...
 
 ## Anchor Steam v1.0 Tutorials
 1. [Basic Scene - Android Studio](https://github.com/Rajawali/Rajawali/wiki/Anchor-01-Basic-Scene-Android-Studio)  
-2. [Using IRajawaliSurface](https://github.com/Rajawali/Rajawali/wiki/Anchor-02-Using-RajawaliSurfaceView-and-RajawaliTextureView)
+2. [Using IRajawaliSurface](https://github.com/Rajawali/Rajawali/wiki/Anchor-02-RajawaliSurfaceView-and-RajawaliTextureView)
 3. [Animation Classes](https://github.com/Rajawali/Rajawali/wiki/Anchor-03-Animation-Classes)
 4. [AWD File Parsing](https://github.com/Rajawali/Rajawali/wiki/Anchor-04-AWD-File-Parsing)
 5. [Using RajawaliScene](https://github.com/Rajawali/Rajawali/wiki/Anchor-05-Using-RajawaliScene)
@@ -50,7 +50,7 @@ coming soon...
 10. [2D Renderer](https://github.com/Rajawali/Rajawali/wiki/v0.9-Tutorial-10-2D-Renderer)  
 11. [Particles](https://github.com/Rajawali/Rajawali/wiki/v0.9-Tutorial-11-Particles)  
 12. [Object Picking](https://github.com/Rajawali/Rajawali/wiki/v0.9-Tutorial-12-Object-Picking)  
-13. [Animation Classes]( https://github.com/Rajawali/Rajawali/wiki/v0.9-Tutorial-v0.9-Animations) 
+13. [Animation Classes]( https://github.com/Rajawali/Rajawali/wiki/v0.9-Tutorial-v0.9-Animation-Classes) 
 14. [Bump Normal Mapping](https://github.com/Rajawali/Rajawali/wiki/v0.9-Tutorial-14-Bump-Normal-Mapping)  
 15. [MD2 Animation](https://github.com/Rajawali/Rajawali/wiki/v0.9-Tutorial-15-MD2-Animation)  
 16. [Collision Detection](https://github.com/Rajawali/Rajawali/wiki/v0.9-Tutorial-16-Collision-Detection)  
