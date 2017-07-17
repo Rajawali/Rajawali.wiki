@@ -8,10 +8,6 @@ The following example is a scene with a red, green, and blue sphere placed aroun
 protected void initScene() {
     getCurrentScene().setBackgroundColor(Color.LTGRAY);
 
-    DirectionalLight key = new DirectionalLight(-3,-4,-5);
-    key.setPower(2);
-    getCurrentScene().addLight(key);
-
     Material red = new Material();
     red.setColor(Color.argb(0x7f, 0xff, 0x00, 0x00));
 
