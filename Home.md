@@ -23,7 +23,7 @@ Join the community on G+ to stay up to date on recent releases and learn about i
 
 [Google+ Rajawali 3D Framework](https://plus.google.com/u/0/communities/116529974266844528013)
 ## Bombshell (Development Version) Tutorials
-coming soon...
+1. [Blending Modes](https://github.com/Rajawali/Rajawali/wiki/Bombshell-01-Blending)  
 
 ## Anchor Steam v1.0 Tutorials
 1. [Basic Scene - Android Studio](https://github.com/Rajawali/Rajawali/wiki/Anchor-01-Basic-Scene-Android-Studio)  
