@@ -1,10 +1,11 @@
-# Blending
+# JBox2D based Dynamics
 (Just dumping information here at the moment, this will be more coherent)
 
 There are many ways to move objects in Rajawali scenes, one is the a built in animation system,
 another way us to move objects via the simulation of rigid body dynamics. Rajawali does not 
 contain a built-in physics engine. So this tutorial will show how to integrate Rajawali
-with JBox2D, where JBox2D provides 2D physics simulation along a single plane in a Rajawali scene.
+with 2D physics simulation along a single plane in a Rajawali scene,
+where [JBox2D](http://www.jbox2d.org/) provides 2D physics simulation.
 
 To do this we construct a Rajawali `Renderer`, a Physics world, and a bridge that links 
 Dynamic and Kinetic bodies in the Physics World with a corresponding `Object3D` in the 
