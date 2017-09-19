@@ -5,7 +5,7 @@
 For those in a hurry, Rajawali pakages are available from [jCenter](https://bintray.com/bintray/jcenter/org.rajawali3d%3Arajawali), the default repository for gradle.  
 Add this line to your `(Module: app) build.gradle` dependencies:
 ```
-    compile 'org.rajawali3d:rajawali:1.1.777'
+    compile 'org.rajawali3d:rajawali:1.1.970'
 ```
 
 For first time users please see the this tutorial provided by one of our users, Clinton Medbery. [Basic Setup & Sphere (Maven)](http://www.clintonmedbery.com/?p=59)
