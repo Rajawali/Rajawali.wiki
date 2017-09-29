@@ -293,10 +293,12 @@ class Bridge {
     }
 
     void PruneDynamics(Scene scene) {
-        for (Map.Entry<Body, Object3D> entry: map.entrySet()) {
+        for(Iterator<Map.Entry<Body, Object3D>> it = map.entrySet().iterator(); it.hasNext(); ) {
+            Map.Entry<Body, Object3D> entry = it.next();
             if(entry.getKey().getPosition().y < -16) {
-                dynamics2D.destroyBody(entry.getKey());
+                physics2D.destroyBody(entry.getKey());
                 scene.removeChild(entry.getValue());
+                it.remove();
             }
         }
     }
