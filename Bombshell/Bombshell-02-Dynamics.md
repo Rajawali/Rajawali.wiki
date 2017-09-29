@@ -60,7 +60,7 @@ Before we begin, add the needed components to our build:
                 bridge.Update();
 
                 if(resetRequested) {
-                    bridge.ResetDynamics(getCurrentScene());
+                    bridge.ClearDynamics(getCurrentScene());
                     bridge.InitDynamics(getCurrentScene());
                     resetRequested = false;
                 } else {
@@ -274,10 +274,12 @@ class Bridge {
         map.put(box, cube);
     }
 
-    void ResetDynamics(Scene scene) {
-        for (Map.Entry<Body, Object3D> entry: map.entrySet()) {
-            dynamics2D.destroyBody(entry.getKey());
+    void ClearDynamics(Scene scene) {
+        for(Iterator<Map.Entry<Body, Object3D>> it = map.entrySet().iterator(); it.hasNext(); ) {
+            Map.Entry<Body, Object3D> entry = it.next();
+            physics2D.destroyBody(entry.getKey());
             scene.removeChild(entry.getValue());
+            it.remove();
         }
     }
 
@@ -298,7 +300,6 @@ class Bridge {
             }
         }
     }
-
 }
 ```
 ## A rudimentary user interation
