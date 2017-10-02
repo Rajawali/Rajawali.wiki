@@ -1,4 +1,5 @@
 # JBox2D based Dynamics
+[[/images/jBox2Dintegration.png|Integration Example Screenshot]]
 (Just dumping information here at the moment, this will be more coherent)
 
 There are many ways to move objects in Rajawali scenes, one is the a built in animation system,
