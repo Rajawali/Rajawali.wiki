@@ -55,6 +55,9 @@ To animate the GIF, the `AnimatedGIFTexture.update()` method needs to be called 
 ```
 
 ## Sprite Sheet Material Plugin
+A sprite sheet is an image containing a collection of smaller images packed together. 
+A sub-image is drawn by adjusting texture coordinates to pick each image out of the sheet. 
+
 [[/images/rotate_sheet.png|Checkerboard Spritesheet]]
 
 ```java

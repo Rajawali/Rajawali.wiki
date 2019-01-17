@@ -25,6 +25,7 @@ Join the community on G+ to stay up to date on recent releases and learn about i
 ## Bombshell (Development Version) Tutorials
 1. [Blending Modes](https://github.com/Rajawali/Rajawali/wiki/Bombshell-01-Blending)  
 2. [JBox2D Dynamics](https://github.com/Rajawali/Rajawali/wiki/Bombshell-02-Dynamics)  
+3. [Dynamic Textures](https://github.com/Rajawali/Rajawali/wiki/Bombshell-03-Dynamic-Textures)  
 
 ## Anchor Steam v1.0 Tutorials
 1. [Basic Scene - Android Studio](https://github.com/Rajawali/Rajawali/wiki/Anchor-01-Basic-Scene-Android-Studio)  
