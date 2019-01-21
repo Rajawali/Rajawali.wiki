@@ -96,7 +96,7 @@ A sub-image is drawn by adjusting texture coordinates to pick each image out of 
 ## Video Textures
 [[/images/rotate_webm.webm|Animated Checkerboard Video]]
 
-~~[android.media.MediaPlayer](https://developer.android.com/reference/android/media/MediaPlayer)~~
+[android.media.MediaPlayer](https://developer.android.com/reference/android/media/MediaPlayer)
  is a class used to control playback of video files.
 
 ```java
