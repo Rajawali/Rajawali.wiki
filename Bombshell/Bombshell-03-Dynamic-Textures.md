@@ -55,10 +55,10 @@ To animate the GIF, the `AnimatedGIFTexture.update()` method needs to be called 
 ```
 
 ## Sprite Sheet Material Plugin
+[[/images/rotate_sheet.png|Checkerboard Spritesheet]]
+
 A sprite sheet is an image containing a collection of smaller images packed together. 
 A sub-image is drawn by adjusting texture coordinates to pick each image out of the sheet. 
-
-[[/images/rotate_sheet.png|Checkerboard Spritesheet]]
 
 ```java
         protected void initScene() {
@@ -91,4 +91,87 @@ A sub-image is drawn by adjusting texture coordinates to pick each image out of 
                 Log.d(getLocalClassName(), e.getMessage());
             }
         }
+```
+
+## Video Textures
+[[/images/rotate_webm.webm|Animated Checkerboard Video]]
+
+~~[android.media.MediaPlayer](https://developer.android.com/reference/android/media/MediaPlayer)~~
+ is a class used to control playback of video files.
+
+```java
+    class VideoTextureRenderer extends Renderer {
+        private MediaPlayer mMediaPlayer;
+        private StreamingTexture mVideoTexture;
+
+        public VideoTextureRenderer(Context context) {
+            super(context);
+        }
+
+        @Override
+        protected void initScene() {
+            try {
+                getCurrentScene().setBackgroundColor(Color.BLUE);
+
+                DirectionalLight key = new DirectionalLight(-3,4,5);
+                key.setPower(5.0f);
+                getCurrentScene().addLight(key);
+
+                mMediaPlayer = MediaPlayer.create(getContext(), R.raw.checkerboard02);
+                mMediaPlayer.setLooping(true);
+                mVideoTexture = new StreamingTexture("rotatingBoards", mMediaPlayer);
+
+                Material material = new Material();
+                material.setColorInfluence(0);
+                material.addTexture(mVideoTexture);
+
+                Object3D obj = new Cube(2);
+                obj.setMaterial(material);
+                getCurrentScene().addChild(obj);
+
+                getCurrentCamera().setPosition(3,4,5);
+                getCurrentCamera().setLookAt(obj.getPosition());
+
+                mMediaPlayer.start();
+            } catch (Exception e) {
+                e.printStackTrace();
+            }
+        }
+
+        @Override
+        protected void onRender(long elapsedRealtime, double deltaTime) {
+            super.onRender(elapsedRealtime, deltaTime);
+            mVideoTexture.update();
+        }
+
+        @Override
+        public void onPause() {
+            super.onPause();
+            if (mMediaPlayer != null)
+                mMediaPlayer.pause();
+        }
+
+        @Override
+        public void onResume() {
+            super.onResume();
+            if (mMediaPlayer != null)
+                mMediaPlayer.start();
+        }
+
+        @Override
+        public void onRenderSurfaceDestroyed(SurfaceTexture surfaceTexture) {
+            super.onRenderSurfaceDestroyed(surfaceTexture);
+            mMediaPlayer.stop();
+            mMediaPlayer.release();
+        }
+
+        @Override
+        public void onOffsetsChanged(float xOffset, float yOffset, float xOffsetStep, float yOffsetStep, int xPixelOffset, int yPixelOffset) {
+
+        }
+
+        @Override
+        public void onTouchEvent(MotionEvent event) {
+        }
+    }
 ```
